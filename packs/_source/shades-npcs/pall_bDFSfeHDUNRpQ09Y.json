@@ -1,0 +1,73 @@
+{
+  "_id": "bDFSfeHDUNRpQ09Y",
+  "name": "Pall",
+  "type": "npc",
+  "img": "icons/svg/skull.svg",
+  "system": {
+    "hits": {
+      "value": 5,
+      "max": 5
+    },
+    "potency": 0,
+    "potencyNote": "",
+    "resistance": 0,
+    "rating": 4,
+    "attacks": 1,
+    "disposition": {
+      "reaction": "Hostile",
+      "attitude": "Overwhelm",
+      "manner": "Hustling"
+    },
+    "hitResolution": {
+      "formula": "1d8",
+      "rows": [
+        {
+          "min": 1,
+          "max": 2,
+          "suit": "hearts",
+          "action": "Jump Scare",
+          "effect": "Moves with erratic speed. Make Distance and make the target Unsteady."
+        },
+        {
+          "min": 3,
+          "max": 4,
+          "suit": "clubs",
+          "action": "Tooth and Nail",
+          "effect": "Battles with bestial rage. Take a Chance: [1-2] 1 Hit, [3-4] Bleeding."
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "suit": "diamonds",
+          "action": "Gesundheit",
+          "effect": "Wrestles to overwhelm, breathing foul vapours. 1 Hit. PHYSICAL Challenge, F: Seizure; else Knocked Prone."
+        },
+        {
+          "min": 7,
+          "max": 8,
+          "suit": "spades",
+          "action": "Bless Your Heart",
+          "effect": "Tears flesh, seeking to gouge out the target's vital organs. 2 Hits."
+        }
+      ]
+    },
+    "description": "<p>A wretched, ragged, sickly-looking soul, yet embodying unspeakable strength of body and spirit. A deranged cad self-inflicting mortal torment to tap the Blessing.</p>",
+    "specials": "<p><strong>Fouled Flesh:</strong> Palls saturate their bodies with poisons. Anyone suffering Bleeding or a Hit must make a one-off PHYSICAL Challenge against a lesser toxin (Core p 39).</p><p><strong>Fate Forged:</strong> Gifted with foresight, a Pall targets a Character, who Falters on a 1-3 during the next conflict.</p>",
+    "marks": ""
+  },
+  "prototypeToken": {
+    "name": "Pall",
+    "actorLink": false,
+    "disposition": -1,
+    "texture": {
+      "src": "icons/svg/skull.svg"
+    }
+  },
+  "items": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!actors!bDFSfeHDUNRpQ09Y"
+}

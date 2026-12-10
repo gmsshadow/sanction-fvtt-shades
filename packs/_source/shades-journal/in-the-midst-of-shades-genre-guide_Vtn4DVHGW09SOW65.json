@@ -1,0 +1,135 @@
+{
+  "_id": "Vtn4DVHGW09SOW65",
+  "name": "In the Midst of Shades: Genre Guide",
+  "pages": [
+    {
+      "_id": "Q4crSiF8qxEex8Xp",
+      "name": "In the Midst of Shades",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<img src=\"modules/sanction-shades/assets/shades-cover.webp\" alt=\"In the Midst of Shades\" style=\"max-width:320px;float:right;margin:0 0 1em 1em\"><p>London, 1840. An age of reason, and nobody believes in ghosts. Yet something has thrown a switch in the ether: the dead no longer move on. They linger in gathering hordes, crowding the gas-lit streets, unseen by all but the Blessed, those whom a brush with death left possessed of the Vision.</p><p>Restless spirits and terrified mortals call on you to set things right. To everyone else you look like you are talking to yourself, chasing the invisible and brawling with thin air. Keep your Decorum, mind your Ha'penny, and learn each Horror's Method before it learns yours.</p>\n<h2>Getting started</h2><ol>\n<li>Make this genre active: the welcome dialog offers <em>Use In the Midst of Shades</em>, or import the Genre Setup from this module's compendium and press <em>Make active</em> in the Genre Builder.</li>\n<li>Create characters. The creator rolls or picks Profession, Diversion and Awakening, lets you assign Resource Steps (D4 plus three Steps, none above D10), and enforces the one supernatural Ability.</li>\n<li>Every Character starts with 3 Hits, Decorum D10, two Ha'penny, and whatever equipment suits their Profession.</li>\n<li>Create a Party for the Moment tracker. Use the <em>Roll Decorum</em>, <em>Random Hook</em> and <em>The Method</em> macros from this module.</li></ol>\n<h2>No fun in pedantry</h2><p>This is the Victorian world seen through modern-media eyes, not a history exam (p 3). Agree the tone with your players at Session Zero, including how much of the period's hardship to show. The rampant inequalities of social class persist; the real-world prejudices that would spoil the game do not.</p>"
+      },
+      "sort": 100000,
+      "_key": "!journal.pages!Vtn4DVHGW09SOW65.Q4crSiF8qxEex8Xp"
+    },
+    {
+      "_id": "jAhjPk2BV8FQYN0B",
+      "name": "Characters and Lifepath",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<h2>Resources</h2><p>Physical and Intellectual match the core Physical and Mental. Supernatural is an attunement with the otherness that has permeated the world since the change, reaching beyond the core game's Willpower (p 5).</p><p>Pick or roll one entry on each table, then choose three of the eight Abilities they offer (p 5). Supernatural Abilities are marked <strong>✦</strong>: a Character can only ever hold one, whether chosen now or learned later with Experience. The creator enforces this.</p><h2>♣ Profession <small>1d10</small></h2><p>What the Character did to earn a living before they experienced their first ghost.</p><table><thead><tr><th>1d10</th><th>Profession</th><th>Abilities</th></tr></thead><tbody><tr><td>1</td><td>Antiquarian</td><td>Occult, History, Debate</td></tr><tr><td>2</td><td>Clergy</td><td>Begging, Theology, Gossip</td></tr><tr><td>3</td><td>Doctor</td><td>Medicine, Science (type), Reassurance</td></tr><tr><td>4</td><td>Engineer</td><td>Mechanics, Demolition, Scavenging</td></tr><tr><td>5</td><td>Explorer</td><td>Science (Astronomy), Wilderness Survival, Animal Handling</td></tr><tr><td>6</td><td>Gentry</td><td>Etiquette, Sports (type), Eloquence</td></tr><tr><td>7</td><td>Journalist</td><td>Art (Writing), Research, Duplicity</td></tr><tr><td>8</td><td>Military Officer</td><td>Militaria, Tactics, Intimidation</td></tr><tr><td>9</td><td>Bobby<br><em>A police officer.</em></td><td>Street Savvy, Traversing, Navigation (Urban)</td></tr><tr><td>10</td><td>File<br><em>One adept in the art of fraud and roguish pursuits.</em></td><td>Appraise, Conceal, Bluff</td></tr></tbody></table><h2>♥ Diversion <small>1d10</small></h2><p>An off-the-clock pursuit, often for more money, respect, or a wider social network.</p><table><thead><tr><th>1d10</th><th>Diversion</th><th>Abilities</th></tr></thead><tbody><tr><td>1</td><td>Invention</td><td>Devices, Craft (Smithing), Art (Sketching)</td></tr><tr><td>2</td><td>Bureaucracy</td><td>Accounting, Ridicule, Bargaining</td></tr><tr><td>3</td><td>Mudlarking</td><td>Antiques, Activity, Scour</td></tr><tr><td>4</td><td>Hospitality</td><td>Brewing, Perform (Dance), Carousing</td></tr><tr><td>5</td><td>Puzzling</td><td>Ciphers, Recreation, Signs</td></tr><tr><td>6</td><td>Fencing</td><td>Forgery, Infiltration, Gammon</td></tr><tr><td>7</td><td>Parties</td><td>Connoisseur, Perform (Acting), Gambling</td></tr><tr><td>8</td><td>Tradition</td><td>Natural History, Craft (Handicraft), Folklore</td></tr><tr><td>9</td><td>Cunning Ways</td><td>Remedies, Foraging, Animal Care</td></tr><tr><td>10</td><td>Travel</td><td>Tracking, Boating or Riding, Navigation (Rural)</td></tr></tbody></table><h2>♠ Awakening <small>1d10</small></h2><p>The near death experience that rattled the Character's soul and gave them the Vision. Its first Ability is supernatural.</p><table><thead><tr><th>1d10</th><th>Awakening</th><th>Abilities</th></tr></thead><tbody><tr><td>1</td><td>Target of violent street crime</td><td><strong>✦ Danger Sense</strong>, Surveillance</td></tr><tr><td>2</td><td>Wrong place, wrong time, wrong whatchamacallit</td><td><strong>✦ Fortune Telling</strong>, Prepared</td></tr><tr><td>3</td><td>Inauspicious discovery of a murder weapon</td><td><strong>✦ History's Touch</strong>, Phrenology</td></tr><tr><td>4</td><td>Double-crossed searching for a valuable item</td><td><strong>✦ Essence Binding</strong>, Sleight of Hand</td></tr><tr><td>5</td><td>Calamitous lack of focus and awareness</td><td><strong>✦ Visions</strong>, Signaling</td></tr><tr><td>6</td><td>Arrogant indifference to an eerie warning</td><td><strong>✦ Visitation</strong>, Provoke</td></tr><tr><td>7</td><td>Ruinous case of mistaken identity</td><td><strong>✦ Warding</strong>, Disguise</td></tr><tr><td>8</td><td>Indelicate surgical intervention</td><td><strong>✦ Well-being</strong>, Anatomy</td></tr><tr><td>9</td><td>Unforeseen scare inducing disaster</td><td><strong>✦ Spirit</strong>, Sneaking</td></tr><tr><td>10</td><td>Betrayal by trusted family or friend</td><td><strong>✦ Temperament</strong>, Ministration</td></tr></tbody></table>"
+      },
+      "sort": 200000,
+      "_key": "!journal.pages!Vtn4DVHGW09SOW65.jAhjPk2BV8FQYN0B"
+    },
+    {
+      "_id": "R27bnCtQoUHEv5ME",
+      "name": "Abilities in Context",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Some Abilities, defined to set their scope (p 7). The others mean what they say.</p><dl><dt>Activity</dt><dd>Energetic pursuits, e.g. running, climbing, or swimming.</dd><dt>Animal Care</dt><dd>How to feed, groom and maintain animals.</dd><dt>Animal Handling</dt><dd>Engaging with and simple training of animals.</dd><dt>Antiques</dt><dd>Assessing the age and origins of an item.</dd><dt>Appraise</dt><dd>Estimating an item's value and authenticity.</dd><dt>Bargaining</dt><dd>Reaching agreement on an outcome of common value to all parties involved.</dd><dt>Begging</dt><dd>Exploiting the emotions of others to acquire something.</dd><dt>Carousing</dt><dd>Altering the regard and disposition of others lubricated by the consumption of alcohol.</dd><dt>Ciphers</dt><dd>Familiarity with the common practices of encoding and decoding hidden messages in text.</dd><dt>Conceal</dt><dd>Knack for identifying a hideaway, without warning, into which an item or person might be stowed.</dd><dt>Connoisseur</dt><dd>Knowledge of the age, vintage and source of a food or drink, like cheese or wine.</dd><dt>Craft (Handicraft)</dt><dd>Creating and mending with simple tools, like splitting a twig to make a peg or mending a hole in a sail.</dd><dt>Craft (Smithing)</dt><dd>Working with appropriate tools, time, heat and metal to create or repair items.</dd><dt>✦ Danger Sense</dt><dd>Physical forewarning of hazard or attack.</dd><dt>Demolition</dt><dd>Grasp of construction to support quick and safe destruction of something, with time and tools.</dd><dt>Devices</dt><dd>Familiarity with the assembly of gadgets and fittings supporting repair or deactivation.</dd><dt>Duplicity</dt><dd>Deceit achieved by convincing two different parties of two different things for long enough to take advantage.</dd><dt>Eloquence</dt><dd>To convince or deceive someone through apt and powerful use of a common language.</dd><dt>✦ Essence Binding</dt><dd>Uncanny pull toward a specific object with which you have previously had contact.</dd><dt>Etiquette</dt><dd>Appreciation of the common behaviours associated with a given culture or social class.</dd><dt>✦ Fortune Telling</dt><dd>Foreboding of a future event through a reading, e.g. Tarot cards, runes, palmistry, tea leaves.</dd><dt>Gammon</dt><dd>Flair for deceiving and fooling others through masking of emotion or body movement. To manipulate and deceive.</dd><dt>Gossip</dt><dd>Extracting varied and often opinionated information from casual conversation.</dd><dt>✦ History's Touch</dt><dd>Perception of a singular key event from the past of an inanimate object after direct and lingering skin contact.</dd><dt>Medicine</dt><dd>Use of drugs, tools and basic procedures to alleviate pain, invigorate, and cure simple ills.</dd><dt>Militaria</dt><dd>Study of the conflicts, commanders, units, and weapons of modern and classical warfare.</dd><dt>Ministration</dt><dd>Preaching to the better nature or judgement of folk.</dd><dt>Natural History</dt><dd>Knowledge and awareness of plant and animal life as a scientific discipline.</dd><dt>Occult</dt><dd>Familiarity with the practises and paraphernalia used by secret societies, sects and folk magicians.</dd><dt>Phrenology</dt><dd>Skill in the identification and measurement of cranial bumps as a prediction of physical and mental health.</dd><dt>Prepared</dt><dd>Anticipation of key needs in the stowage of gear.</dd><dt>Recreation</dt><dd>Familiarity with the rules and order of play for a variety of indoor and outdoor pastimes.</dd><dt>Remedies</dt><dd>Gathering, preparation and application of natural curatives to treat ailments and afflictions.</dd><dt>Research</dt><dd>Practice in using varied sources in the acquisition, catalogue and summary of information.</dd><dt>Ridicule</dt><dd>Distraction or coercion through derisory language and mockery of a person or thing.</dd><dt>Scavenging</dt><dd>Extraction of useful scraps or components from amid a mass of junk or rubbish.</dd><dt>Science (Astronomy)</dt><dd>Study of the heavenly bodies, both as theory and as a navigational aid.</dd><dt>Science (type)</dt><dd>Knowledge and application of one of the sciences (choose) common to the period.</dd><dt>Scour</dt><dd>Approaching a search through the focused scanning of a small area for fine details.</dd><dt>Signaling</dt><dd>Sending and decoding coherent messages over great ranges.</dd><dt>Signs</dt><dd>Familiarity with the practices of certain groups and guilds to communicate through abstract symbols and markings.</dd><dt>✦ Spirit</dt><dd>Perception of the ethereal evidence, via auras, of possession, domination, geas or hexes.</dd><dt>Street Savvy</dt><dd>Shrewd awareness of the people and practices while working and living on the street.</dd><dt>✦ Temperament</dt><dd>Aura perception, alerting emotional imbalance or irregular behaviour.</dd><dt>Traversing</dt><dd>Discipline in the fast and efficient movement between two points, without assistance or special equipment.</dd><dt>✦ Visions</dt><dd>Sensory attunement to perceive fragments of awareness about people or locations beyond natural range.</dd><dt>✦ Visitation</dt><dd>Communion with local spirits in casual conversation; otherworldly gossip.</dd><dt>✦ Warding</dt><dd>Establishing temporary concealment or diversion from the eavesdropping or awareness of a single otherworldly entity.</dd><dt>✦ Well-being</dt><dd>Aura perception, alerting physical compromise or imbalance.</dd><dt>Wilderness Survival</dt><dd>Experience with camping, hiking and hunting.</dd></dl>"
+      },
+      "sort": 300000,
+      "_key": "!journal.pages!Vtn4DVHGW09SOW65.R27bnCtQoUHEv5ME"
+    },
+    {
+      "_id": "fWCmTPgc8UCdgH70",
+      "name": "Ha'penny",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Each Character starts every investigation with two Ha'penny, and can't recover spent ones until the next investigation, however many sessions it runs (p 8). Experience can buy two more, as with Fortune (Core p 45). The sheet tracks them as a tally, and a chat card's <em>Spend Ha'penny</em> button handles a re-roll.</p>\n<ul><li><strong>Re-roll:</strong> any roll, including the GM's behind the screen or another player's.</li>\n<li><strong>Special Gear:</strong> temporary, non-unique, non-supernatural, single-use equipment of low to moderate value; not treasure. It can be protection, like a shield or something to parry with, that prevents damage to the Character for a Moment (all enemy damage until their next Action).</li>\n<li><strong>Hail a Patterer:</strong> call on a contact who deals in information. Ask the GM a question and get a complete and beneficial answer that moves the story on, played out as an exchange with the Patterer. A Patterer can be approached at any time, but only this spend guarantees accuracy.</li></ul>"
+      },
+      "sort": 400000,
+      "_key": "!journal.pages!Vtn4DVHGW09SOW65.fWCmTPgc8UCdgH70"
+    },
+    {
+      "_id": "BlEP9szKR83qu2Ue",
+      "name": "Decorum",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>The outward appearance of activities that alarm others; not sanity. Everyone starts at D10. Roll it when the public sees a Character acting inexplicably, i.e. dealing with the dead. Success: they pass it off. Falter: the die Steps Down and the GM rolls a fresh Reaction for the witnesses with the die Decorum was before it Stepped Down. Below D4 is a lapse in Decorum: the Character is carted away for the safety of the public and misses the next adventure.</p>\n<h2>Maintaining Decorum</h2><p>Roll whenever the public witnesses a Character acting inexplicably: an argument, chase or fight with an invisible counterpart, a visible effect of the dead such as flying through the air, or knowledge only the dead could have (p 9). Roll it from the character sheet's Elements, or select tokens and use the <em>Roll Decorum</em> macro.</p>\n<h2>Reacting to a slip</h2><p>On a Falter the chat card rolls a fresh Reaction with the die Decorum was before it Stepped Down (1d10 when it falls from D10 to D8, and so on), so positive reactions dwindle fast. That Reaction can spread to anyone who might have heard about the slip. A Hostile member of the public won't attack, but treats the Character as a threat waiting to happen: they protect themselves, make distance, and may call in the Police in London, a constable elsewhere, or an angry mob. The <em>Dismissive Behaviour</em> table suits old friends and daily contacts (p 10).</p>\n<h2>A lapse in Decorum</h2><p>Falling below D4 is a monumental lapse: the public raises the alarm and the Character is carted away. Play a final emotive scene, then bring in another Character so the player isn't idle (p 10). The Character misses the next adventure, recovering in a sanitarium or the countryside.</p><p>Record each lapse in Decorum. From the second lapse, roll 1d6: under your number of lapses to date and the stay becomes permanent. Recovery means time away from society, in a sanitarium or the depths of the countryside; it reboots public perception. The chat card adds the lapse to <em>Lapses in Decorum</em> and rolls the 1d6 for you. After recovery, set Decorum back to D10 on the sheet.</p>"
+      },
+      "sort": 500000,
+      "_key": "!journal.pages!Vtn4DVHGW09SOW65.BlEP9szKR83qu2Ue"
+    },
+    {
+      "_id": "LOIoDYm8COi9rwT9",
+      "name": "Grey Victoriana",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>The 1840s: railways, industry and the growth of cities, alongside cholera, depression and Chartism (p 12). Telegraph lines follow only the railways; people walk, ride, take the omnibus or try new-fangled bicycles; streets are gas-lit and homes rely on candles. Policing outside London is old school.</p>\n<h2>London</h2><p>A city on the cusp: workers flood in for poor day labour, single-family homes become sub-let warrens, effluent chokes the Thames, and narrow alleys knot together like a spider's web.</p>\n<h2>The Grand Cemetery</h2><p>Non-denominational cemeteries spread through the 1830s. The pinnacle is the Grand Cemetery by Primrose Hill: 150 acres of Greek Revival design by Francis Goodwin, with snaking paths, gardens and a Parthenon-like chapel for half a million souls. Goodwin hoped it would solve the problem of the city's dead. He couldn't have been more wrong.</p>\n<h2>Arcadian Burials and Cemeteries (ABC)</h2><p>ABC bankrolled the Grand Cemetery and keeps expanding, its grey-suited sales-folk as common as costermongers. Its cemeteries around London are scrupulously maintained, heavily secured, and all follow one carefully mapped design of paths, water courses and chapels.</p>\n<h2>The Blessed and the Lost</h2><p>Patterns have power. The Grand Cemetery's layout seems to have flipped the pathways of the dead: they can no longer move on and have become the Lost, each handling the delay in their own way. Those who survived a brush with death gained the Vision. Many were broken by it or block it out with drink, faith or denial. A few learned to live in a world crowded with the dead, and to lie about the strange things others see them do.</p>\n<h2>The Glove and the Heel</h2><p>Some Blessed turn their gifts to crime. Stanfield Peace, shoemaker and burglar, built The Glove, a network of London's worst offenders marked by crimson leather mitts. Henry de La Poer Beresford, the Mad Marquis of Waterford, became the focus of wealthy, wayward types who terrorise the streets in disguise: the Spring-heeled.</p>"
+      },
+      "sort": 600000,
+      "_key": "!journal.pages!Vtn4DVHGW09SOW65.LOIoDYm8COi9rwT9"
+    },
+    {
+      "_id": "Fn0dRJDiK3Qru7TA",
+      "name": "Adventures",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Usually a ghost with an issue, met directly or through an intermediary, needs investigating. Then a complication puts the Characters in danger or under too much public attention (p 17). They are the only ones who can do the job, and the job is never as simple as it looked.</p>\n<h2>Elements of play</h2><table><thead><tr><th>Characters investigate for</th><th>Ghosts seek release from</th><th>The End</th></tr></thead><tbody>\n<tr><td><strong>Understanding:</strong> they have gifts, but how and why?</td><td><strong>Restriction:</strong> forces seek to control them.</td><td><strong>Horrors turned:</strong> a running battle against the Horrors.</td></tr>\n<tr><td><strong>The Greater Good:</strong> no reward but knowing they help.</td><td><strong>Torment:</strong> cults and horrors threaten annihilation.</td><td><strong>Wedge removed:</strong> shift the path back so the dead can depart.</td></tr>\n<tr><td><strong>Release:</strong> only the Blessed seek an answer to the stigma of the Vision.</td><td><strong>Existence:</strong> transition to the afterlife.</td><td><strong>Pattern erased:</strong> find the cause, likely ending with the destruction of part or all of the Grand Cemetery.</td></tr>\n</tbody></table><p>Characters do this for good reasons, not self-serving ones. Ghosts want out; Horrors want in, driven by sinful appetites that hint at Hell. Mortals exploit ghosts too. A campaign peels back layers: battling Horrors is the start, opposing the ABC eases the path back, and restoring the balance means disrupting the Grand Cemetery (p 18).</p>\n<h2>Random Hooks</h2><p>Roll or choose from Contact, Offers, Task, Something, Where and Dilemma (p 19), or use the <em>Random Hook</em> macro. You don't need every table.</p>"
+      },
+      "sort": 700000,
+      "_key": "!journal.pages!Vtn4DVHGW09SOW65.Fn0dRJDiK3Qru7TA"
+    },
+    {
+      "_id": "cQ9HZ3WoZ7f5uOtd",
+      "name": "Menagerie and The Method",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Recycle creatures from the core book or other Genre Setups freely (p 20). Sum up mundane NPCs as a Rating on the Average Antagonist Table (Core p 47) with an Ability from the Lifepath that helps them: an Urchin R1 [Traversing], an ex-Soldier R2 [Intimidation]. For Police, use the Guard (Beat Cop) from the core Sample Threats.</p>\n<h2>The Lost and the Damned</h2><p>Ghosts, the Lost, seek release. Rather than fight, understand what traps them: people, an immoral group, or a bond to an act, item or place. They can still move on once their goals or torments are resolved. The Damned are Horrors leaking into our world, and they won't go easily back into the box. The Blessed can hurt and be hurt by spirits, but should always ask, \"Can we make progress another way?\"</p>\n<h2>The Method</h2><p>Horrors are end-of-level bosses (p 21). Reducing one to 0 Hits only drives it away. To defeat it the Characters must uncover its weaknesses and apply them, then reduce it to 0 Hits: this is the Method, found in old books, esoteric lore, folk tradition, scary stories, or by trial and error. A Horror has as many steps to its Method as it has Specials on the Average Antagonist Table. Roll on <em>The Method</em> and its kicker tables, or use the macro.</p><ul><li><strong>Destroy</strong> (Keepsake, Place, Plant, Remains): Something anchors the Horror here, and only deliberate disconnection breaks the link: getting rid of an object completely, like chopping down a tree or burning a skeleton, or disconnecting it, like sanctifying a desecrated church.</li><li><strong>Ward</strong> (Name, Sign, Incantation, Sound): Words have power. A true name, an inscribed sigil, a recited poem or a recreated argument might be enough, if events don't conspire to interrupt or drown out the ward.</li><li><strong>Contest</strong> (Riddle, Challenge, Scholarly/Folklore, Personal): The Characters must confound the Horror to best it, like casting rice before a vampire or out-riddling the Sphinx.</li><li><strong>Resolution</strong> (Debt, Bond, Task, Ownership): A contract or spit-and-handshake agreement remains outstanding or has fallen into a long-standing dispute.</li><li><strong>Recover</strong> (Object, Keepsake, Contract, Memory): Loss burdens; restoring it means an arduous search for a needle in a haystack: a gift, a reward, a picture or a lost pledge.</li><li><strong>Disperse</strong> (Weapon, Symbol, Gift, Element (choose)): The ritual needs an item that touches, strikes or is scattered over the target: their grave dirt, an upturned horseshoe, a special blade.</li></ul>\n<p>The six Threats from the Menagerie are in this module's <em>Menagerie</em> compendium.</p>"
+      },
+      "sort": 800000,
+      "_key": "!journal.pages!Vtn4DVHGW09SOW65.cQ9HZ3WoZ7f5uOtd"
+    }
+  ],
+  "ownership": {
+    "default": 2
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!journal!Vtn4DVHGW09SOW65"
+}

@@ -1,0 +1,19 @@
+{
+  "_id": "F7TrkRnw4qG5UCeV",
+  "name": "Recreation",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Puzzling",
+    "description": "<p>Familiarity with the rules and order of play for a variety of indoor and outdoor pastimes.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!F7TrkRnw4qG5UCeV"
+}

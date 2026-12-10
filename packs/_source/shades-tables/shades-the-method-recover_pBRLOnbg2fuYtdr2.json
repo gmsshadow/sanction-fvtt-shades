@@ -1,0 +1,75 @@
+{
+  "_id": "pBRLOnbg2fuYtdr2",
+  "name": "Shades: The Method, Recover",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d4",
+  "replacement": true,
+  "displayRoll": true,
+  "description": "Loss burdens; restoring it means an arduous search for a needle in a haystack: a gift, a reward, a picture or a lost pledge.",
+  "results": [
+    {
+      "_id": "GY3z0JZRhXtnJkYt",
+      "type": "text",
+      "name": "Recover: Object",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!pBRLOnbg2fuYtdr2.GY3z0JZRhXtnJkYt"
+    },
+    {
+      "_id": "gSQGrPkJPRRCr1Qp",
+      "type": "text",
+      "name": "Recover: Keepsake",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!pBRLOnbg2fuYtdr2.gSQGrPkJPRRCr1Qp"
+    },
+    {
+      "_id": "RRrfLGcLhJlEdawE",
+      "type": "text",
+      "name": "Recover: Contract",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!pBRLOnbg2fuYtdr2.RRrfLGcLhJlEdawE"
+    },
+    {
+      "_id": "lLUlBwXrcaIILivF",
+      "type": "text",
+      "name": "Recover: Memory",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!pBRLOnbg2fuYtdr2.lLUlBwXrcaIILivF"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "folder": "zgOMXP3NCafmTtog",
+  "_key": "!tables!pBRLOnbg2fuYtdr2"
+}

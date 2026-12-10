@@ -1,0 +1,73 @@
+{
+  "_id": "JcvX1YDDINa4txrT",
+  "name": "The Beloved",
+  "type": "npc",
+  "img": "icons/svg/angel.svg",
+  "system": {
+    "hits": {
+      "value": 3,
+      "max": 3
+    },
+    "potency": -1,
+    "potencyNote": "",
+    "resistance": -1,
+    "rating": 2,
+    "attacks": 1,
+    "disposition": {
+      "reaction": "Neutral",
+      "attitude": "Question",
+      "manner": "Proportionate"
+    },
+    "hitResolution": {
+      "formula": "1d8",
+      "rows": [
+        {
+          "min": 1,
+          "max": 2,
+          "suit": "hearts",
+          "action": "A Vision of Beauty",
+          "effect": "A visitation of a loved one manifests. Make Distance."
+        },
+        {
+          "min": 3,
+          "max": 4,
+          "suit": "clubs",
+          "action": "Green Eyed Monster",
+          "effect": "Target swallowed: Choking. PHYSICAL Challenge to avoid 1 Hit."
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "suit": "diamonds",
+          "action": "Dearest Heart",
+          "effect": "Painful aching of the heart: Internal Bleeding."
+        },
+        {
+          "min": 7,
+          "max": 8,
+          "suit": "spades",
+          "action": "Love Sick",
+          "effect": "Overcome with weakness. 1 Hit; SUPERNATURAL Challenge, F: afflicted with Melancholy."
+        }
+      ]
+    },
+    "description": "<p>Spirits driven by the need to love and be loved. In undeath, as in life, their need often tears themselves and the object of their affection apart.</p>",
+    "specials": "<p><strong>Possessed:</strong> Takes over and inhabits a living soul, who acts out its melancholic needs in moments of exhaustion. A SUPERNATURAL Challenge resists the possession, and again each time The Beloved tries to influence the victim.</p><p><strong>Bonded:</strong> Establishes a soul bond so that any harm inflicted on The Beloved is reflected onto the bonded victim. A SUPERNATURAL Challenge resists the bond.</p><p><strong>Enraptured:</strong> The target cannot harm, or have harm enacted on, The Beloved. A SUPERNATURAL Challenge resists this allure.</p><p><strong>Unnatural:</strong> Immune to physical attacks, unless Ward (Lover's True Name). Resistance: n/a.</p>",
+    "marks": ""
+  },
+  "prototypeToken": {
+    "name": "The Beloved",
+    "actorLink": false,
+    "disposition": -1,
+    "texture": {
+      "src": "icons/svg/angel.svg"
+    }
+  },
+  "items": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!actors!JcvX1YDDINa4txrT"
+}

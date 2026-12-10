@@ -1,0 +1,19 @@
+{
+  "_id": "vbJio2wBsJ3MNdmL",
+  "name": "Perform (Acting)",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "",
+    "negative": false,
+    "source": "Parties",
+    "description": ""
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!vbJio2wBsJ3MNdmL"
+}

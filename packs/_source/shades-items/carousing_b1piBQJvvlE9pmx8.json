@@ -1,0 +1,19 @@
+{
+  "_id": "b1piBQJvvlE9pmx8",
+  "name": "Carousing",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "",
+    "negative": false,
+    "source": "Hospitality",
+    "description": "<p>Altering the regard and disposition of others lubricated by the consumption of alcohol.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!b1piBQJvvlE9pmx8"
+}

@@ -1,0 +1,19 @@
+{
+  "_id": "fanFaggYVvW4MSTO",
+  "name": "Reassurance",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "",
+    "negative": false,
+    "source": "Doctor",
+    "description": ""
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!fanFaggYVvW4MSTO"
+}

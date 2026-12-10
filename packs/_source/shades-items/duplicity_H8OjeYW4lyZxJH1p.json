@@ -1,0 +1,19 @@
+{
+  "_id": "H8OjeYW4lyZxJH1p",
+  "name": "Duplicity",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "",
+    "negative": false,
+    "source": "Journalist",
+    "description": "<p>Deceit achieved by convincing two different parties of two different things for long enough to take advantage.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!H8OjeYW4lyZxJH1p"
+}

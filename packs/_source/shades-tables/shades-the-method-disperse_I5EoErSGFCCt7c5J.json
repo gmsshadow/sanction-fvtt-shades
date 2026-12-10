@@ -1,0 +1,75 @@
+{
+  "_id": "I5EoErSGFCCt7c5J",
+  "name": "Shades: The Method, Disperse",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d4",
+  "replacement": true,
+  "displayRoll": true,
+  "description": "The ritual needs an item that touches, strikes or is scattered over the target: their grave dirt, an upturned horseshoe, a special blade.",
+  "results": [
+    {
+      "_id": "GehfPDlUCmTUBjhZ",
+      "type": "text",
+      "name": "Disperse: Weapon",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!I5EoErSGFCCt7c5J.GehfPDlUCmTUBjhZ"
+    },
+    {
+      "_id": "JYPdHjNtUOgHDJfE",
+      "type": "text",
+      "name": "Disperse: Symbol",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!I5EoErSGFCCt7c5J.JYPdHjNtUOgHDJfE"
+    },
+    {
+      "_id": "OLe0vrwg2JGWJidt",
+      "type": "text",
+      "name": "Disperse: Gift",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!I5EoErSGFCCt7c5J.OLe0vrwg2JGWJidt"
+    },
+    {
+      "_id": "vDeVFuuHiuAtElCk",
+      "type": "text",
+      "name": "Disperse: Element (choose)",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!I5EoErSGFCCt7c5J.vDeVFuuHiuAtElCk"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "folder": "zgOMXP3NCafmTtog",
+  "_key": "!tables!I5EoErSGFCCt7c5J"
+}

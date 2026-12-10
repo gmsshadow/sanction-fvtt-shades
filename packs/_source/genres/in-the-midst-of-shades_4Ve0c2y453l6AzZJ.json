@@ -1,0 +1,866 @@
+{
+  "_id": "4Ve0c2y453l6AzZJ",
+  "name": "In the Midst of Shades",
+  "type": "genre",
+  "img": "modules/sanction-shades/assets/shades-cover-thumb.webp",
+  "system": {
+    "identity": {
+      "pitch": "<p>London, 1840. An age of reason, and nobody believes in ghosts. Yet something has thrown a switch in the ether: the dead no longer move on. They linger in gathering hordes, crowding the gas-lit streets, unseen by all but the Blessed, those whom a brush with death left possessed of the Vision.</p><p>Restless spirits and terrified mortals call on you to set things right. To everyone else you look like you are talking to yourself, chasing the invisible and brawling with thin air. Keep your Decorum, mind your Ha'penny, and learn each Horror's Method before it learns yours.</p>",
+      "cover": "modules/sanction-shades/assets/shades-cover.webp",
+      "landing": "modules/sanction-shades/assets/shades-landing.webp",
+      "colors": {
+        "primary": "#3b3f46",
+        "accent": "#bcd0d4",
+        "ink": "#1f1d1c",
+        "paper": "#f4f2ee"
+      },
+      "terms": {
+        "character": "Character",
+        "characters": "The Blessed",
+        "gm": "GM",
+        "ability": "Ability",
+        "abilities": "Abilities",
+        "gear": "Equipment",
+        "hits": "Hits",
+        "consequences": "Consequences",
+        "party": "Party",
+        "lifepath": "Lifepath"
+      }
+    },
+    "resources": [
+      {
+        "key": "physical",
+        "label": "Physical",
+        "abbr": "PHY",
+        "description": "Concerns of the body: force, endurance, coordination, speed, shrugging off toxins and sickness."
+      },
+      {
+        "key": "intellectual",
+        "label": "Intellectual",
+        "abbr": "INT",
+        "description": "Structured knowledge, clarity of thought, memory, cause and effect, lore and puzzles."
+      },
+      {
+        "key": "supernatural",
+        "label": "Supernatural",
+        "abbr": "SUP",
+        "description": "Attunement with the otherness that has surrounded and permeated the world since the change, reaching beyond the Willpower of the core game."
+      }
+    ],
+    "creation": {
+      "method": "points",
+      "baseStep": 0,
+      "points": 3,
+      "maxStep": 3,
+      "resourceTable": "",
+      "abilityPicks": 3,
+      "allowRandom": true
+    },
+    "harm": {
+      "hits": 3,
+      "hitsCap": 2,
+      "resistance": true,
+      "falterConsequence": "",
+      "consequences": [
+        {
+          "name": "Bleeding",
+          "lethal": true,
+          "lingering": false,
+          "noHits": false,
+          "description": ""
+        },
+        {
+          "name": "Bruised",
+          "lethal": true,
+          "lingering": false,
+          "noHits": false,
+          "description": ""
+        },
+        {
+          "name": "Bloody",
+          "lethal": true,
+          "lingering": false,
+          "noHits": false,
+          "description": ""
+        },
+        {
+          "name": "Crushed",
+          "lethal": true,
+          "lingering": true,
+          "noHits": false,
+          "description": "Lingers until treated properly."
+        },
+        {
+          "name": "Burnt",
+          "lethal": true,
+          "lingering": false,
+          "noHits": false,
+          "description": ""
+        },
+        {
+          "name": "Choking",
+          "lethal": true,
+          "lingering": false,
+          "noHits": false,
+          "description": "Strangled, smothered or swallowed."
+        },
+        {
+          "name": "Internal Bleeding",
+          "lethal": true,
+          "lingering": true,
+          "noHits": false,
+          "description": "Lingers until treated properly."
+        },
+        {
+          "name": "Seizure",
+          "lethal": true,
+          "lingering": false,
+          "noHits": false,
+          "description": ""
+        },
+        {
+          "name": "Swine Flu",
+          "lethal": true,
+          "lingering": true,
+          "noHits": false,
+          "description": "Fever, lethargy and ulcers from a Sewer Pig's bite. Step Down Physical Challenges until cured."
+        },
+        {
+          "name": "Melancholy",
+          "lethal": false,
+          "lingering": true,
+          "noHits": false,
+          "description": "Heartsick and weak after a brush with The Beloved."
+        },
+        {
+          "name": "Unsteady",
+          "lethal": false,
+          "lingering": false,
+          "noHits": false,
+          "description": "Non-lethal."
+        },
+        {
+          "name": "Dazed",
+          "lethal": false,
+          "lingering": false,
+          "noHits": false,
+          "description": "Non-lethal."
+        },
+        {
+          "name": "Restrained",
+          "lethal": false,
+          "lingering": false,
+          "noHits": false,
+          "description": "Non-lethal."
+        },
+        {
+          "name": "Knocked Prone",
+          "lethal": false,
+          "lingering": false,
+          "noHits": true,
+          "description": "A Moment to get back up ends it."
+        }
+      ],
+      "hitResolution": {
+        "formula": "1d8",
+        "rows": [
+          {
+            "min": 1,
+            "max": 2,
+            "suit": "hearts",
+            "action": "Back Off",
+            "effect": "Make Distance"
+          },
+          {
+            "min": 3,
+            "max": 4,
+            "suit": "clubs",
+            "action": "Jab",
+            "effect": "Bruised"
+          },
+          {
+            "min": 5,
+            "max": 6,
+            "suit": "diamonds",
+            "action": "Graze",
+            "effect": "Bloody"
+          },
+          {
+            "min": 7,
+            "max": 8,
+            "suit": "spades",
+            "action": "Strike",
+            "effect": "1 Hit"
+          }
+        ]
+      }
+    },
+    "lifepath": {
+      "tables": [
+        {
+          "key": "profession",
+          "label": "Profession",
+          "suit": "clubs",
+          "formula": "1d10",
+          "description": "What the Character did to earn a living before they experienced their first ghost.",
+          "entries": [
+            {
+              "id": "mL622ltIiCP30fpt",
+              "name": "Antiquarian",
+              "min": 1,
+              "max": 1,
+              "description": "",
+              "abilities": [
+                "Occult",
+                "History",
+                "Debate"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "t9dOixzvWgl8SdaP",
+              "name": "Clergy",
+              "min": 2,
+              "max": 2,
+              "description": "",
+              "abilities": [
+                "Begging",
+                "Theology",
+                "Gossip"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "mkWIEfOU8BjXm262",
+              "name": "Doctor",
+              "min": 3,
+              "max": 3,
+              "description": "",
+              "abilities": [
+                "Medicine",
+                "Science (type)",
+                "Reassurance"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "hwJQgl6IGN6CkwCp",
+              "name": "Engineer",
+              "min": 4,
+              "max": 4,
+              "description": "",
+              "abilities": [
+                "Mechanics",
+                "Demolition",
+                "Scavenging"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "kF9dyurP3INmD4OJ",
+              "name": "Explorer",
+              "min": 5,
+              "max": 5,
+              "description": "",
+              "abilities": [
+                "Science (Astronomy)",
+                "Wilderness Survival",
+                "Animal Handling"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "vd7GWb2inJzSFYbG",
+              "name": "Gentry",
+              "min": 6,
+              "max": 6,
+              "description": "",
+              "abilities": [
+                "Etiquette",
+                "Sports (type)",
+                "Eloquence"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "c8B96ICPLRwKIWx5",
+              "name": "Journalist",
+              "min": 7,
+              "max": 7,
+              "description": "",
+              "abilities": [
+                "Art (Writing)",
+                "Research",
+                "Duplicity"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "TBPX7HTaG1Chwa8t",
+              "name": "Military Officer",
+              "min": 8,
+              "max": 8,
+              "description": "",
+              "abilities": [
+                "Militaria",
+                "Tactics",
+                "Intimidation"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "y9RB3vSSF1f15JYB",
+              "name": "Bobby",
+              "min": 9,
+              "max": 9,
+              "description": "A police officer.",
+              "abilities": [
+                "Street Savvy",
+                "Traversing",
+                "Navigation (Urban)"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "JDwaBzZWHoCuwGh5",
+              "name": "File",
+              "min": 10,
+              "max": 10,
+              "description": "One adept in the art of fraud and roguish pursuits.",
+              "abilities": [
+                "Appraise",
+                "Conceal",
+                "Bluff"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            }
+          ]
+        },
+        {
+          "key": "diversion",
+          "label": "Diversion",
+          "suit": "hearts",
+          "formula": "1d10",
+          "description": "An off-the-clock pursuit, often for more money, respect, or a wider social network.",
+          "entries": [
+            {
+              "id": "6P2PfSy0UlskDaDl",
+              "name": "Invention",
+              "min": 1,
+              "max": 1,
+              "description": "",
+              "abilities": [
+                "Devices",
+                "Craft (Smithing)",
+                "Art (Sketching)"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "LYQU7c4qkLoi4ehB",
+              "name": "Bureaucracy",
+              "min": 2,
+              "max": 2,
+              "description": "",
+              "abilities": [
+                "Accounting",
+                "Ridicule",
+                "Bargaining"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "uvIDCZ3S6AER3c1X",
+              "name": "Mudlarking",
+              "min": 3,
+              "max": 3,
+              "description": "",
+              "abilities": [
+                "Antiques",
+                "Activity",
+                "Scour"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "9sAVvqtwvCkSqCBH",
+              "name": "Hospitality",
+              "min": 4,
+              "max": 4,
+              "description": "",
+              "abilities": [
+                "Brewing",
+                "Perform (Dance)",
+                "Carousing"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "Ej5yAgy1dyzKDW0B",
+              "name": "Puzzling",
+              "min": 5,
+              "max": 5,
+              "description": "",
+              "abilities": [
+                "Ciphers",
+                "Recreation",
+                "Signs"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "PWQD6e7BOOxRRHsv",
+              "name": "Fencing",
+              "min": 6,
+              "max": 6,
+              "description": "",
+              "abilities": [
+                "Forgery",
+                "Infiltration",
+                "Gammon"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "pFVNPSYeArElBX8U",
+              "name": "Parties",
+              "min": 7,
+              "max": 7,
+              "description": "",
+              "abilities": [
+                "Connoisseur",
+                "Perform (Acting)",
+                "Gambling"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "AemGTSrnocZ01RG3",
+              "name": "Tradition",
+              "min": 8,
+              "max": 8,
+              "description": "",
+              "abilities": [
+                "Natural History",
+                "Craft (Handicraft)",
+                "Folklore"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "srJVFEK8omaqTnnh",
+              "name": "Cunning Ways",
+              "min": 9,
+              "max": 9,
+              "description": "",
+              "abilities": [
+                "Remedies",
+                "Foraging",
+                "Animal Care"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "2CI78HEHfCsjlwb5",
+              "name": "Travel",
+              "min": 10,
+              "max": 10,
+              "description": "",
+              "abilities": [
+                "Tracking",
+                "Boating or Riding",
+                "Navigation (Rural)"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            }
+          ]
+        },
+        {
+          "key": "awakening",
+          "label": "Awakening",
+          "suit": "spades",
+          "formula": "1d10",
+          "description": "The near death experience that rattled the Character's soul and gave them the Vision. Its first Ability is supernatural.",
+          "entries": [
+            {
+              "id": "F7oaaZaYRfLN5pBm",
+              "name": "Target of violent street crime",
+              "min": 1,
+              "max": 1,
+              "description": "",
+              "abilities": [
+                "Danger Sense",
+                "Surveillance"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "l3VDMTFQzwBj4LvF",
+              "name": "Wrong place, wrong time, wrong whatchamacallit",
+              "min": 2,
+              "max": 2,
+              "description": "",
+              "abilities": [
+                "Fortune Telling",
+                "Prepared"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "4RguH0YBGxlYVUxD",
+              "name": "Inauspicious discovery of a murder weapon",
+              "min": 3,
+              "max": 3,
+              "description": "",
+              "abilities": [
+                "History's Touch",
+                "Phrenology"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "5b58I7mYktQFPRwd",
+              "name": "Double-crossed searching for a valuable item",
+              "min": 4,
+              "max": 4,
+              "description": "",
+              "abilities": [
+                "Essence Binding",
+                "Sleight of Hand"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "9uuybD76hUYtOpC8",
+              "name": "Calamitous lack of focus and awareness",
+              "min": 5,
+              "max": 5,
+              "description": "",
+              "abilities": [
+                "Visions",
+                "Signaling"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "74wV51BY28Hu7IsJ",
+              "name": "Arrogant indifference to an eerie warning",
+              "min": 6,
+              "max": 6,
+              "description": "",
+              "abilities": [
+                "Visitation",
+                "Provoke"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "zQ6gg5lpsylEXNyA",
+              "name": "Ruinous case of mistaken identity",
+              "min": 7,
+              "max": 7,
+              "description": "",
+              "abilities": [
+                "Warding",
+                "Disguise"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "7tJ8hyUYbwnBzBft",
+              "name": "Indelicate surgical intervention",
+              "min": 8,
+              "max": 8,
+              "description": "",
+              "abilities": [
+                "Well-being",
+                "Anatomy"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "x83Bp8qoI6Js5H54",
+              "name": "Unforeseen scare inducing disaster",
+              "min": 9,
+              "max": 9,
+              "description": "",
+              "abilities": [
+                "Spirit",
+                "Sneaking"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            },
+            {
+              "id": "oUULIyzucJWWsGC0",
+              "name": "Betrayal by trusted family or friend",
+              "min": 10,
+              "max": 10,
+              "description": "",
+              "abilities": [
+                "Temperament",
+                "Ministration"
+              ],
+              "resources": {},
+              "hits": 0,
+              "gear": ""
+            }
+          ]
+        }
+      ],
+      "abilityResources": {
+        "Danger Sense": "supernatural",
+        "Fortune Telling": "supernatural",
+        "History's Touch": "supernatural",
+        "Essence Binding": "supernatural",
+        "Visions": "supernatural",
+        "Visitation": "supernatural",
+        "Warding": "supernatural",
+        "Well-being": "supernatural",
+        "Spirit": "supernatural",
+        "Temperament": "supernatural",
+        "Activity": "physical",
+        "Traversing": "physical",
+        "Sports (type)": "physical",
+        "Demolition": "physical",
+        "Craft (Smithing)": "physical",
+        "Craft (Handicraft)": "physical",
+        "Foraging": "physical",
+        "Wilderness Survival": "physical",
+        "Boating or Riding": "physical",
+        "Sleight of Hand": "physical",
+        "Sneaking": "physical",
+        "Scavenging": "physical",
+        "Perform (Dance)": "physical",
+        "Infiltration": "physical",
+        "Occult": "intellectual",
+        "History": "intellectual",
+        "Theology": "intellectual",
+        "Medicine": "intellectual",
+        "Science (type)": "intellectual",
+        "Mechanics": "intellectual",
+        "Science (Astronomy)": "intellectual",
+        "Research": "intellectual",
+        "Militaria": "intellectual",
+        "Tactics": "intellectual",
+        "Navigation (Urban)": "intellectual",
+        "Navigation (Rural)": "intellectual",
+        "Appraise": "intellectual",
+        "Devices": "intellectual",
+        "Accounting": "intellectual",
+        "Antiques": "intellectual",
+        "Ciphers": "intellectual",
+        "Signs": "intellectual",
+        "Forgery": "intellectual",
+        "Connoisseur": "intellectual",
+        "Natural History": "intellectual",
+        "Folklore": "intellectual",
+        "Remedies": "intellectual",
+        "Tracking": "intellectual",
+        "Phrenology": "intellectual",
+        "Anatomy": "intellectual",
+        "Scour": "intellectual",
+        "Recreation": "intellectual",
+        "Art (Writing)": "intellectual",
+        "Art (Sketching)": "intellectual",
+        "Signaling": "intellectual",
+        "Brewing": "intellectual",
+        "Prepared": "intellectual",
+        "Surveillance": "intellectual"
+      },
+      "restricted": {
+        "label": "Supernatural",
+        "max": 1,
+        "abilities": [
+          "Danger Sense",
+          "Fortune Telling",
+          "History's Touch",
+          "Essence Binding",
+          "Visions",
+          "Visitation",
+          "Warding",
+          "Well-being",
+          "Spirit",
+          "Temperament"
+        ]
+      }
+    },
+    "elements": [
+      {
+        "key": "decorum",
+        "label": "Decorum",
+        "type": "trackDie",
+        "scope": "character",
+        "description": "The outward appearance of activities that alarm others; not sanity. Everyone starts at D10. Roll it when the public sees a Character acting inexplicably, i.e. dealing with the dead. Success: they pass it off. Falter: the die Steps Down and the GM rolls a fresh Reaction for the witnesses with the die Decorum was before it Stepped Down. Below D4 is a lapse in Decorum: the Character is carted away for the safety of the public and misses the next adventure.",
+        "start": 0,
+        "min": 0,
+        "max": 0,
+        "refresh": "none",
+        "step": 3,
+        "target": 3,
+        "targetCounter": "",
+        "recastFalter": false,
+        "abilityGate": "",
+        "usesPerSession": 0,
+        "formula": "1@die",
+        "thresholds": [],
+        "outcomes": [
+          {
+            "min": 1,
+            "max": 1,
+            "name": "Hostile",
+            "description": "No assault, but they treat the Character as a danger waiting to happen: they protect themselves and their loved ones, make distance, and may call the Police or rouse a mob."
+          },
+          {
+            "min": 2,
+            "max": 3,
+            "name": "Inhospitable",
+            "description": "Alarmed and unwelcoming. Word spreads; expect a Dismissive Behaviour."
+          },
+          {
+            "min": 4,
+            "max": 7,
+            "name": "Neutral",
+            "description": "Uneasy, but they keep it to themselves for now."
+          },
+          {
+            "min": 8,
+            "max": 9,
+            "name": "Amiable",
+            "description": "Puzzled, yet inclined to give the Character the benefit of the doubt."
+          },
+          {
+            "min": 10,
+            "max": 10,
+            "name": "Friendly",
+            "description": "Fascinated rather than frightened."
+          }
+        ],
+        "pairs": [],
+        "pairTarget": 4,
+        "pairReset": 3,
+        "exhaustCounter": "lapses",
+        "exhaustCheck": "1d6",
+        "exhaustNote": "The stay becomes permanent: no effort will recover the Character's reputation, and they slip out of view for good."
+      },
+      {
+        "key": "lapses",
+        "label": "Lapses in Decorum",
+        "type": "counter",
+        "scope": "character",
+        "description": "Record each lapse in Decorum. From the second lapse, roll 1d6: under your number of lapses to date and the stay becomes permanent. Recovery means time away from society, in a sanitarium or the depths of the countryside; it reboots public perception.",
+        "start": 0,
+        "min": 0,
+        "max": 0,
+        "refresh": "none",
+        "step": 0,
+        "target": 3,
+        "targetCounter": "",
+        "recastFalter": false,
+        "abilityGate": "",
+        "usesPerSession": 0,
+        "formula": "",
+        "thresholds": [],
+        "outcomes": [],
+        "pairs": [],
+        "pairTarget": 4,
+        "pairReset": 3,
+        "exhaustCounter": "",
+        "exhaustCheck": "",
+        "exhaustNote": ""
+      }
+    ],
+    "gear": {
+      "tableKey": "",
+      "tables": [],
+      "common": ""
+    },
+    "advancement": {
+      "name": "Experience",
+      "abbr": "EP",
+      "award": 1,
+      "abilityCost": 3,
+      "resourceCost": 5,
+      "hitsMultiplier": 1,
+      "fortuneCost": 1,
+      "fortuneAmount": 2
+    },
+    "fortune": {
+      "enabled": true,
+      "name": "Ha'penny",
+      "mode": "tally",
+      "tally": 2,
+      "max": 0,
+      "refresh": "adventure"
+    },
+    "hazards": "<p>Poisons, toxins and disease follow the core rules (Core pp 38-39). Cholera is endemic in 1840s London.</p>"
+  },
+  "flags": {
+    "sanction": {
+      "genreId": "shades"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!4Ve0c2y453l6AzZJ"
+}

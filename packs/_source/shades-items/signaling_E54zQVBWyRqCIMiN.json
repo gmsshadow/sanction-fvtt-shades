@@ -1,0 +1,19 @@
+{
+  "_id": "E54zQVBWyRqCIMiN",
+  "name": "Signaling",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Calamitous lack of focus and awareness",
+    "description": "<p>Sending and decoding coherent messages over great ranges.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!E54zQVBWyRqCIMiN"
+}

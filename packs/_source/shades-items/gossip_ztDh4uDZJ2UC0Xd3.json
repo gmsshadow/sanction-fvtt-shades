@@ -1,0 +1,19 @@
+{
+  "_id": "ztDh4uDZJ2UC0Xd3",
+  "name": "Gossip",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "",
+    "negative": false,
+    "source": "Clergy",
+    "description": "<p>Extracting varied and often opinionated information from casual conversation.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!ztDh4uDZJ2UC0Xd3"
+}

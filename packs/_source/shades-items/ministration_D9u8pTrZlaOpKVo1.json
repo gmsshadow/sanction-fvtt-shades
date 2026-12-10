@@ -1,0 +1,19 @@
+{
+  "_id": "D9u8pTrZlaOpKVo1",
+  "name": "Ministration",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "",
+    "negative": false,
+    "source": "Betrayal by trusted family or friend",
+    "description": "<p>Preaching to the better nature or judgement of folk.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!D9u8pTrZlaOpKVo1"
+}

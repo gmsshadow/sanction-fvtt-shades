@@ -1,0 +1,103 @@
+{
+  "_id": "HfgEfbBupEM8CraW",
+  "name": "Shades: Hook 6. Dilemma",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "description": "Random Hooks (p 19): roll some or all, or choose.",
+  "results": [
+    {
+      "_id": "2LicwnDCY9wH46Px",
+      "type": "text",
+      "name": "A conflicting goal or competition",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!HfgEfbBupEM8CraW.2LicwnDCY9wH46Px"
+    },
+    {
+      "_id": "ExDlO6Le8V8Q1Zp8",
+      "type": "text",
+      "name": "A lot of attention or bystanders",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!HfgEfbBupEM8CraW.ExDlO6Le8V8Q1Zp8"
+    },
+    {
+      "_id": "Kl4Zo2CupkBYhwIy",
+      "type": "text",
+      "name": "Problem escalates significantly",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!HfgEfbBupEM8CraW.Kl4Zo2CupkBYhwIy"
+    },
+    {
+      "_id": "t77Pegk8FFpn0ngi",
+      "type": "text",
+      "name": "Contact arrested or incapacitated",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!HfgEfbBupEM8CraW.t77Pegk8FFpn0ngi"
+    },
+    {
+      "_id": "1v2mmsrEemIHhHbP",
+      "type": "text",
+      "name": "A self-serving agenda",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!HfgEfbBupEM8CraW.1v2mmsrEemIHhHbP"
+    },
+    {
+      "_id": "Tt3czyZtSNf10Dal",
+      "type": "text",
+      "name": "A half truth or intentional lie",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!HfgEfbBupEM8CraW.Tt3czyZtSNf10Dal"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "folder": "AnKqihGfYaiiM0C4",
+  "_key": "!tables!HfgEfbBupEM8CraW"
+}

@@ -1,0 +1,103 @@
+{
+  "_id": "apCmS14YKGcSFfLZ",
+  "name": "Shades: Hook 1. Contact",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "description": "Random Hooks (p 19): roll some or all, or choose.",
+  "results": [
+    {
+      "_id": "HGlGz8uUYw1DM0A4",
+      "type": "text",
+      "name": "Associate from old Profession",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!apCmS14YKGcSFfLZ.HGlGz8uUYw1DM0A4"
+    },
+    {
+      "_id": "dn0YECCL1tm0n3e1",
+      "type": "text",
+      "name": "Acquaintance or Family",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!apCmS14YKGcSFfLZ.dn0YECCL1tm0n3e1"
+    },
+    {
+      "_id": "QlcAB877xb0YQ3PT",
+      "type": "text",
+      "name": "Ordinary Citizen",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!apCmS14YKGcSFfLZ.QlcAB877xb0YQ3PT"
+    },
+    {
+      "_id": "UmcPvAAjU5OWHklm",
+      "type": "text",
+      "name": "Trader or Shopkeeper",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!apCmS14YKGcSFfLZ.UmcPvAAjU5OWHklm"
+    },
+    {
+      "_id": "5fkrXpvn3zWREJb5",
+      "type": "text",
+      "name": "Criminal or Washed-Up Figure",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!apCmS14YKGcSFfLZ.5fkrXpvn3zWREJb5"
+    },
+    {
+      "_id": "bsCJjYxmAbHqfibQ",
+      "type": "text",
+      "name": "Nobility, Celebrity or Cultist",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!apCmS14YKGcSFfLZ.bsCJjYxmAbHqfibQ"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "folder": "AnKqihGfYaiiM0C4",
+  "_key": "!tables!apCmS14YKGcSFfLZ"
+}

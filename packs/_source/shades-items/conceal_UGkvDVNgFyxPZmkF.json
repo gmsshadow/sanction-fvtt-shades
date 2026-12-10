@@ -1,0 +1,19 @@
+{
+  "_id": "UGkvDVNgFyxPZmkF",
+  "name": "Conceal",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "",
+    "negative": false,
+    "source": "File",
+    "description": "<p>Knack for identifying a hideaway, without warning, into which an item or person might be stowed.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!UGkvDVNgFyxPZmkF"
+}

@@ -1,0 +1,159 @@
+{
+  "_id": "iNsH3p9CrlmW0F2H",
+  "name": "Shades: Profession ♣",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "description": "What the Character did before their first ghost (p 6).",
+  "results": [
+    {
+      "_id": "5UfXL3meSpJvQBUp",
+      "type": "text",
+      "name": "Antiquarian",
+      "description": "<em>Occult, History, Debate</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!iNsH3p9CrlmW0F2H.5UfXL3meSpJvQBUp"
+    },
+    {
+      "_id": "RqHOwr3aZKEIsxM3",
+      "type": "text",
+      "name": "Clergy",
+      "description": "<em>Begging, Theology, Gossip</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!iNsH3p9CrlmW0F2H.RqHOwr3aZKEIsxM3"
+    },
+    {
+      "_id": "18akGVjZOESgSrC4",
+      "type": "text",
+      "name": "Doctor",
+      "description": "<em>Medicine, Science (type), Reassurance</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!iNsH3p9CrlmW0F2H.18akGVjZOESgSrC4"
+    },
+    {
+      "_id": "AVpJnHOnWVh7fvwG",
+      "type": "text",
+      "name": "Engineer",
+      "description": "<em>Mechanics, Demolition, Scavenging</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!iNsH3p9CrlmW0F2H.AVpJnHOnWVh7fvwG"
+    },
+    {
+      "_id": "wKXOQ2WUCv89jQMO",
+      "type": "text",
+      "name": "Explorer",
+      "description": "<em>Science (Astronomy), Wilderness Survival, Animal Handling</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!iNsH3p9CrlmW0F2H.wKXOQ2WUCv89jQMO"
+    },
+    {
+      "_id": "SXLNCiT4f0DG9gCA",
+      "type": "text",
+      "name": "Gentry",
+      "description": "<em>Etiquette, Sports (type), Eloquence</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!iNsH3p9CrlmW0F2H.SXLNCiT4f0DG9gCA"
+    },
+    {
+      "_id": "SrJ4MxrS3n3AisBy",
+      "type": "text",
+      "name": "Journalist",
+      "description": "<em>Art (Writing), Research, Duplicity</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!iNsH3p9CrlmW0F2H.SrJ4MxrS3n3AisBy"
+    },
+    {
+      "_id": "O9yJBT3h7wEs0mbz",
+      "type": "text",
+      "name": "Military Officer",
+      "description": "<em>Militaria, Tactics, Intimidation</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!iNsH3p9CrlmW0F2H.O9yJBT3h7wEs0mbz"
+    },
+    {
+      "_id": "7jriX4Koab2KqtyA",
+      "type": "text",
+      "name": "Bobby",
+      "description": "A police officer.<br><em>Street Savvy, Traversing, Navigation (Urban)</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!iNsH3p9CrlmW0F2H.7jriX4Koab2KqtyA"
+    },
+    {
+      "_id": "R7MujZOSlJrDRRS5",
+      "type": "text",
+      "name": "File",
+      "description": "One adept in the art of fraud and roguish pursuits.<br><em>Appraise, Conceal, Bluff</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!iNsH3p9CrlmW0F2H.R7MujZOSlJrDRRS5"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "folder": "XjkIQID4PpdDVSdW",
+  "_key": "!tables!iNsH3p9CrlmW0F2H"
+}

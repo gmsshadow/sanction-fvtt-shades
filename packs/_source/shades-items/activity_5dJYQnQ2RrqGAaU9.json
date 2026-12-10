@@ -1,0 +1,19 @@
+{
+  "_id": "5dJYQnQ2RrqGAaU9",
+  "name": "Activity",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "physical",
+    "negative": false,
+    "source": "Mudlarking",
+    "description": "<p>Energetic pursuits, e.g. running, climbing, or swimming.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!5dJYQnQ2RrqGAaU9"
+}

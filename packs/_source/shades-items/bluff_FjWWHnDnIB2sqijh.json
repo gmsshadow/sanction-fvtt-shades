@@ -1,0 +1,19 @@
+{
+  "_id": "FjWWHnDnIB2sqijh",
+  "name": "Bluff",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "",
+    "negative": false,
+    "source": "File",
+    "description": ""
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!FjWWHnDnIB2sqijh"
+}

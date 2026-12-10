@@ -1,0 +1,19 @@
+{
+  "_id": "LYy7ZQaknwWU0ATt",
+  "name": "Danger Sense",
+  "type": "ability",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "resource": "supernatural",
+    "negative": false,
+    "source": "Target of violent street crime",
+    "description": "<p>Physical forewarning of hazard or attack.</p><p><em>Supernatural.</em> A Character can hold only one supernatural Ability.</p>"
+  },
+  "folder": "AlN3MOxTsaAfQYRn",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!LYy7ZQaknwWU0ATt"
+}

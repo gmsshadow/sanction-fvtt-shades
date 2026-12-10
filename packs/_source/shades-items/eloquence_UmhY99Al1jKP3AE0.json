@@ -1,0 +1,19 @@
+{
+  "_id": "UmhY99Al1jKP3AE0",
+  "name": "Eloquence",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "",
+    "negative": false,
+    "source": "Gentry",
+    "description": "<p>To convince or deceive someone through apt and powerful use of a common language.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!UmhY99Al1jKP3AE0"
+}

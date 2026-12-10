@@ -1,0 +1,19 @@
+{
+  "_id": "MiiUuskSJ3MMXaVw",
+  "name": "History's Touch",
+  "type": "ability",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "resource": "supernatural",
+    "negative": false,
+    "source": "Inauspicious discovery of a murder weapon",
+    "description": "<p>Perception of a singular key event from the past of an inanimate object after direct and lingering skin contact.</p><p><em>Supernatural.</em> A Character can hold only one supernatural Ability.</p>"
+  },
+  "folder": "AlN3MOxTsaAfQYRn",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!MiiUuskSJ3MMXaVw"
+}

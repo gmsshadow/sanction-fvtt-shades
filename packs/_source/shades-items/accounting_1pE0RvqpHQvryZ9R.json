@@ -1,0 +1,19 @@
+{
+  "_id": "1pE0RvqpHQvryZ9R",
+  "name": "Accounting",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Bureaucracy",
+    "description": ""
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!1pE0RvqpHQvryZ9R"
+}

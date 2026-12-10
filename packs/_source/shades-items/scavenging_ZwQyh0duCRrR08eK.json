@@ -1,0 +1,19 @@
+{
+  "_id": "ZwQyh0duCRrR08eK",
+  "name": "Scavenging",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "physical",
+    "negative": false,
+    "source": "Engineer",
+    "description": "<p>Extraction of useful scraps or components from amid a mass of junk or rubbish.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!ZwQyh0duCRrR08eK"
+}

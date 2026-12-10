@@ -1,0 +1,19 @@
+{
+  "_id": "LLJrS4KIG6kwbgkH",
+  "name": "Shades: The Method",
+  "type": "script",
+  "img": "icons/svg/skull.svg",
+  "command": "// Roll a Horror's Method (Shades p 21): one step per Special, each with its kicker.\nconst steps = Number(await foundry.applications.api.DialogV2.prompt({\n  window: { title: \"The Method\" },\n  content: '<div class=\"form-group\"><label>Steps (the Horror\\'s Specials)</label><input type=\"number\" name=\"n\" value=\"3\" min=\"1\" max=\"6\"></div>',\n  ok: { callback: (e, b) => b.form.elements.n.value },\n  rejectClose: false\n}) || 0);\nif (!steps) return;\nconst method = await fromUuid(\"Compendium.sanction-shades.shades-tables.RollTable.NDODkI5uv8AIzmnK\");\nconst kickers = {\"Destroy\":\"Compendium.sanction-shades.shades-tables.RollTable.BxyCAKydMF2WHjr2\",\"Ward\":\"Compendium.sanction-shades.shades-tables.RollTable.jiNb5L6pWc06URyD\",\"Contest\":\"Compendium.sanction-shades.shades-tables.RollTable.zHB4ujrD4vnABqzi\",\"Resolution\":\"Compendium.sanction-shades.shades-tables.RollTable.YNcMuCmO8zYuLChd\",\"Recover\":\"Compendium.sanction-shades.shades-tables.RollTable.pBRLOnbg2fuYtdr2\",\"Disperse\":\"Compendium.sanction-shades.shades-tables.RollTable.I5EoErSGFCCt7c5J\"};\nconst lines = [];\nfor (let i = 0; i < steps; i++) {\n  const { results } = await method.roll();\n  const name = results[0]?.name ?? results[0]?.text;\n  const kicker = await fromUuid(kickers[name]);\n  const k = kicker ? (await kicker.roll()).results[0] : null;\n  lines.push(`<li>${k?.name ?? k?.text ?? name}</li>`);\n}\nChatMessage.create({ content: `<h3>The Method</h3><ol>${lines.join(\"\")}</ol>`, whisper: ChatMessage.getWhisperRecipients(\"GM\") });",
+  "scope": "global",
+  "author": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!macros!LLJrS4KIG6kwbgkH"
+}

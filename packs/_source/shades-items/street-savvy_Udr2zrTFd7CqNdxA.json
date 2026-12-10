@@ -1,0 +1,19 @@
+{
+  "_id": "Udr2zrTFd7CqNdxA",
+  "name": "Street Savvy",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "",
+    "negative": false,
+    "source": "Bobby",
+    "description": "<p>Shrewd awareness of the people and practices while working and living on the street.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!Udr2zrTFd7CqNdxA"
+}

@@ -1,0 +1,19 @@
+{
+  "_id": "0ozqfrk7zOpiFcLt",
+  "name": "Wilderness Survival",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "physical",
+    "negative": false,
+    "source": "Explorer",
+    "description": "<p>Experience with camping, hiking and hunting.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!0ozqfrk7zOpiFcLt"
+}

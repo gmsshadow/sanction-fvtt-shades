@@ -1,0 +1,19 @@
+{
+  "_id": "77aKN0OIG1RlcUqu",
+  "name": "Natural History",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Tradition",
+    "description": "<p>Knowledge and awareness of plant and animal life as a scientific discipline.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!77aKN0OIG1RlcUqu"
+}

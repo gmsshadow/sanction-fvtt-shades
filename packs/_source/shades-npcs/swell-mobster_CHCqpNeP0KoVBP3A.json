@@ -1,0 +1,73 @@
+{
+  "_id": "CHCqpNeP0KoVBP3A",
+  "name": "Swell-Mobster",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "hits": {
+      "value": 3,
+      "max": 3
+    },
+    "potency": 0,
+    "potencyNote": "",
+    "resistance": 0,
+    "rating": 2,
+    "attacks": 1,
+    "disposition": {
+      "reaction": "Inhospitable",
+      "attitude": "Mislead",
+      "manner": "Calculating"
+    },
+    "hitResolution": {
+      "formula": "1d8",
+      "rows": [
+        {
+          "min": 1,
+          "max": 2,
+          "suit": "hearts",
+          "action": "Back Off",
+          "effect": "Be crafty, and not too bold. Make Distance."
+        },
+        {
+          "min": 3,
+          "max": 4,
+          "suit": "clubs",
+          "action": "Graze",
+          "effect": "A swift slice with a razor-edged blade. Bleeding."
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "suit": "diamonds",
+          "action": "Solid Strike",
+          "effect": "Dead men never repent. 1 Hit."
+        },
+        {
+          "min": 7,
+          "max": 8,
+          "suit": "spades",
+          "action": "Telling Blow",
+          "effect": "This is your share. 1 Hit; PHYSICAL Challenge, F: Knocked Prone."
+        }
+      ]
+    },
+    "description": "<p>A well-dressed, silver-tongued low-life, common to the streets both day and night. Possessed of a disarming manner, dressed in stolen finery and jewellery.</p>",
+    "specials": "<p><strong>Ill-favoured:</strong> Once per conflict, reflect damage suffered or a negative outcome onto a target Character. A Stepped Down SUPERNATURAL Challenge avoids it, if they wish.</p><p><strong>Followers:</strong> Commands 3d6+6 Rating worth of followers as a gang, generally R1 Urchins and R2 Brutes. Useful to harass or intimidate.</p>",
+    "marks": ""
+  },
+  "prototypeToken": {
+    "name": "Swell-Mobster",
+    "actorLink": false,
+    "disposition": -1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    }
+  },
+  "items": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!actors!CHCqpNeP0KoVBP3A"
+}

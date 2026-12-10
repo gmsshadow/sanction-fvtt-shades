@@ -1,0 +1,159 @@
+{
+  "_id": "LUAqPoiHd3ccg2JF",
+  "name": "Shades: Dismissive Behaviour",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "description": "How old friends, associates and daily contacts treat a Character after a slip (p 10).",
+  "results": [
+    {
+      "_id": "gGKPuVIcrbtyUY4C",
+      "type": "text",
+      "name": "Abused and chased by taunting children",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!LUAqPoiHd3ccg2JF.gGKPuVIcrbtyUY4C"
+    },
+    {
+      "_id": "aoygine89ibqMgsL",
+      "type": "text",
+      "name": "Declined invitations from regular social partners (cards, dancing, etc.)",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!LUAqPoiHd3ccg2JF.aoygine89ibqMgsL"
+    },
+    {
+      "_id": "QkyvfZFb7h1RpYmv",
+      "type": "text",
+      "name": "Refused entry to club, hotel, guild hall, bank or other establishment",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!LUAqPoiHd3ccg2JF.QkyvfZFb7h1RpYmv"
+    },
+    {
+      "_id": "tgP0mroGu8UjLrmk",
+      "type": "text",
+      "name": "Declined attempt to book a meal, high tea or similar engagement",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!LUAqPoiHd3ccg2JF.tgP0mroGu8UjLrmk"
+    },
+    {
+      "_id": "B8HpwKmpdWyRqNaq",
+      "type": "text",
+      "name": "Requested to vacate current lodgings on short notice",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!LUAqPoiHd3ccg2JF.B8HpwKmpdWyRqNaq"
+    },
+    {
+      "_id": "Pnp5j7vVGZq75Epj",
+      "type": "text",
+      "name": "Pestered by the Police to prove identity, warrant current activity, etc.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!LUAqPoiHd3ccg2JF.Pnp5j7vVGZq75Epj"
+    },
+    {
+      "_id": "uN0bgbB6LpuI90hi",
+      "type": "text",
+      "name": "Passed over in favour of others for trusted tasks or responsibilities",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!LUAqPoiHd3ccg2JF.uN0bgbB6LpuI90hi"
+    },
+    {
+      "_id": "u2ZMIZGDHMuqG2HY",
+      "type": "text",
+      "name": "Old debts called in and line of credit severely limited or frozen",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!LUAqPoiHd3ccg2JF.u2ZMIZGDHMuqG2HY"
+    },
+    {
+      "_id": "mvFA6IoWDZI63vHL",
+      "type": "text",
+      "name": "Shunned socially and physically avoided: \"Sent to Coventry\"",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!LUAqPoiHd3ccg2JF.mvFA6IoWDZI63vHL"
+    },
+    {
+      "_id": "nDCFwlAKBqlIzTd1",
+      "type": "text",
+      "name": "Treated like a child or a helpless soul",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!LUAqPoiHd3ccg2JF.nDCFwlAKBqlIzTd1"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "folder": "9OXmH9li0VAdD5Oc",
+  "_key": "!tables!LUAqPoiHd3ccg2JF"
+}

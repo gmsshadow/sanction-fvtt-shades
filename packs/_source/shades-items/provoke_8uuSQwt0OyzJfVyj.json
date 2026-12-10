@@ -1,0 +1,19 @@
+{
+  "_id": "8uuSQwt0OyzJfVyj",
+  "name": "Provoke",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "",
+    "negative": false,
+    "source": "Arrogant indifference to an eerie warning",
+    "description": ""
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!8uuSQwt0OyzJfVyj"
+}

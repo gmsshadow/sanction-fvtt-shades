@@ -1,0 +1,103 @@
+{
+  "_id": "pDXl3EAlFeqbCJiQ",
+  "name": "Shades: Hook 2. Offers",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "description": "Random Hooks (p 19): roll some or all, or choose.",
+  "results": [
+    {
+      "_id": "S4ZK7OFBnApwDAUK",
+      "type": "text",
+      "name": "A Favour",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!pDXl3EAlFeqbCJiQ.S4ZK7OFBnApwDAUK"
+    },
+    {
+      "_id": "aS0kbPJn6rgUkBGF",
+      "type": "text",
+      "name": "An Object",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!pDXl3EAlFeqbCJiQ.aS0kbPJn6rgUkBGF"
+    },
+    {
+      "_id": "uw9wTD5xYWCi1sCy",
+      "type": "text",
+      "name": "A Service",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!pDXl3EAlFeqbCJiQ.uw9wTD5xYWCi1sCy"
+    },
+    {
+      "_id": "vIDXhvQuoqKSryZ9",
+      "type": "text",
+      "name": "A Place to Stay or Use",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!pDXl3EAlFeqbCJiQ.vIDXhvQuoqKSryZ9"
+    },
+    {
+      "_id": "vmtXELFIzyXhluUv",
+      "type": "text",
+      "name": "Nothing but Thanks",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!pDXl3EAlFeqbCJiQ.vmtXELFIzyXhluUv"
+    },
+    {
+      "_id": "Be9SmPd6qJhjYVEV",
+      "type": "text",
+      "name": "Money (1d6: 1, Little to 6, Plenty)",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!pDXl3EAlFeqbCJiQ.Be9SmPd6qJhjYVEV"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "folder": "AnKqihGfYaiiM0C4",
+  "_key": "!tables!pDXl3EAlFeqbCJiQ"
+}

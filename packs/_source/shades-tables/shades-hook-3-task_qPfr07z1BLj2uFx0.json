@@ -1,0 +1,103 @@
+{
+  "_id": "qPfr07z1BLj2uFx0",
+  "name": "Shades: Hook 3. Task",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "description": "Random Hooks (p 19): roll some or all, or choose.",
+  "results": [
+    {
+      "_id": "cbsQHBeDPgR6UsKK",
+      "type": "text",
+      "name": "Escort",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!qPfr07z1BLj2uFx0.cbsQHBeDPgR6UsKK"
+    },
+    {
+      "_id": "sqofK2B0RN3ecwWz",
+      "type": "text",
+      "name": "Protect",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!qPfr07z1BLj2uFx0.sqofK2B0RN3ecwWz"
+    },
+    {
+      "_id": "TxTl1W3I8xwoXYyC",
+      "type": "text",
+      "name": "Find",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!qPfr07z1BLj2uFx0.TxTl1W3I8xwoXYyC"
+    },
+    {
+      "_id": "4KcntAdXht0mkqCv",
+      "type": "text",
+      "name": "Observe",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!qPfr07z1BLj2uFx0.4KcntAdXht0mkqCv"
+    },
+    {
+      "_id": "gp2FzW4IMCNTOgMO",
+      "type": "text",
+      "name": "Disperse",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!qPfr07z1BLj2uFx0.gp2FzW4IMCNTOgMO"
+    },
+    {
+      "_id": "eNcy4s9SKmCZm5VH",
+      "type": "text",
+      "name": "Destroy",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!qPfr07z1BLj2uFx0.eNcy4s9SKmCZm5VH"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "folder": "AnKqihGfYaiiM0C4",
+  "_key": "!tables!qPfr07z1BLj2uFx0"
+}

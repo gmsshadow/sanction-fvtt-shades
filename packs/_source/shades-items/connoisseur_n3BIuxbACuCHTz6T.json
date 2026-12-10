@@ -1,0 +1,19 @@
+{
+  "_id": "n3BIuxbACuCHTz6T",
+  "name": "Connoisseur",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Parties",
+    "description": "<p>Knowledge of the age, vintage and source of a food or drink, like cheese or wine.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!n3BIuxbACuCHTz6T"
+}

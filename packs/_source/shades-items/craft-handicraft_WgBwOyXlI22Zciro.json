@@ -1,0 +1,19 @@
+{
+  "_id": "WgBwOyXlI22Zciro",
+  "name": "Craft (Handicraft)",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "physical",
+    "negative": false,
+    "source": "Tradition",
+    "description": "<p>Creating and mending with simple tools, like splitting a twig to make a peg or mending a hole in a sail.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!WgBwOyXlI22Zciro"
+}

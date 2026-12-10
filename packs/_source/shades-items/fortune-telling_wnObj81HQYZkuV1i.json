@@ -1,0 +1,19 @@
+{
+  "_id": "wnObj81HQYZkuV1i",
+  "name": "Fortune Telling",
+  "type": "ability",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "resource": "supernatural",
+    "negative": false,
+    "source": "Wrong place, wrong time, wrong whatchamacallit",
+    "description": "<p>Foreboding of a future event through a reading, e.g. Tarot cards, runes, palmistry, tea leaves.</p><p><em>Supernatural.</em> A Character can hold only one supernatural Ability.</p>"
+  },
+  "folder": "AlN3MOxTsaAfQYRn",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!wnObj81HQYZkuV1i"
+}

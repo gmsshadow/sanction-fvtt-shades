@@ -1,0 +1,19 @@
+{
+  "_id": "GUt92GPx40L80mzr",
+  "name": "Science (Astronomy)",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Explorer",
+    "description": "<p>Study of the heavenly bodies, both as theory and as a navigational aid.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!GUt92GPx40L80mzr"
+}

@@ -1,0 +1,19 @@
+{
+  "_id": "BVg1XzvI9Ssh8bA1",
+  "name": "Spirit",
+  "type": "ability",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "resource": "supernatural",
+    "negative": false,
+    "source": "Unforeseen scare inducing disaster",
+    "description": "<p>Perception of the ethereal evidence, via auras, of possession, domination, geas or hexes.</p><p><em>Supernatural.</em> A Character can hold only one supernatural Ability.</p>"
+  },
+  "folder": "AlN3MOxTsaAfQYRn",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!BVg1XzvI9Ssh8bA1"
+}

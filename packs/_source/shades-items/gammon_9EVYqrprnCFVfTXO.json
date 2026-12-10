@@ -1,0 +1,19 @@
+{
+  "_id": "9EVYqrprnCFVfTXO",
+  "name": "Gammon",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "",
+    "negative": false,
+    "source": "Fencing",
+    "description": "<p>Flair for deceiving and fooling others through masking of emotion or body movement. To manipulate and deceive.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!9EVYqrprnCFVfTXO"
+}

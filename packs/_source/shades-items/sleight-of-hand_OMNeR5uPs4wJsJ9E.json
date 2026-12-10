@@ -1,0 +1,19 @@
+{
+  "_id": "OMNeR5uPs4wJsJ9E",
+  "name": "Sleight of Hand",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "physical",
+    "negative": false,
+    "source": "Double-crossed searching for a valuable item",
+    "description": ""
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!OMNeR5uPs4wJsJ9E"
+}

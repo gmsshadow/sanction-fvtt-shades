@@ -1,0 +1,19 @@
+{
+  "_id": "DJprgclzDMqev8sp",
+  "name": "Craft (Smithing)",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "physical",
+    "negative": false,
+    "source": "Invention",
+    "description": "<p>Working with appropriate tools, time, heat and metal to create or repair items.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!DJprgclzDMqev8sp"
+}

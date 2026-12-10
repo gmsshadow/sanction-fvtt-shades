@@ -1,0 +1,19 @@
+{
+  "_id": "Tp8mNzLQ4eMAUqwq",
+  "name": "Antiques",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Mudlarking",
+    "description": "<p>Assessing the age and origins of an item.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!Tp8mNzLQ4eMAUqwq"
+}

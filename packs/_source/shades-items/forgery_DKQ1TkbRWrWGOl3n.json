@@ -1,0 +1,19 @@
+{
+  "_id": "DKQ1TkbRWrWGOl3n",
+  "name": "Forgery",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Fencing",
+    "description": ""
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!DKQ1TkbRWrWGOl3n"
+}

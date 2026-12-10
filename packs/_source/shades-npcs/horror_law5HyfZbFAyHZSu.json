@@ -1,0 +1,73 @@
+{
+  "_id": "law5HyfZbFAyHZSu",
+  "name": "Horror",
+  "type": "npc",
+  "img": "icons/svg/terror.svg",
+  "system": {
+    "hits": {
+      "value": 8,
+      "max": 8
+    },
+    "potency": -2,
+    "potencyNote": "",
+    "resistance": 2,
+    "rating": 7,
+    "attacks": 2,
+    "disposition": {
+      "reaction": "Hostile",
+      "attitude": "Overwhelm",
+      "manner": "Hustling"
+    },
+    "hitResolution": {
+      "formula": "1d8",
+      "rows": [
+        {
+          "min": 1,
+          "max": 2,
+          "suit": "hearts",
+          "action": "Baleful Blast",
+          "effect": "1 Hit. PHYSICAL Challenge, F: Unsteady and Seizure; else Knocked Prone."
+        },
+        {
+          "min": 3,
+          "max": 4,
+          "suit": "clubs",
+          "action": "Spectral Scuffle",
+          "effect": "Thick ropes of silvery tendrils grapple and tear. 2 Hits."
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "suit": "diamonds",
+          "action": "Soul Scrape",
+          "effect": "Flesh, bone and spirit scream as one. 3 Hits."
+        },
+        {
+          "min": 7,
+          "max": 8,
+          "suit": "spades",
+          "action": "Spirit Rend",
+          "effect": "Silvery tendrils play with the target like a rag doll. 2 Hits. Take a Chance: [1-2] Step Down the target's SUPERNATURAL Resource, [3-4] Unsteady."
+        }
+      ]
+    },
+    "description": "<p>Entities named and motivated by sin and the drive of base instinct. Shifting and inhuman manifestations of the netherworld, filled with rage, hunger and malice.</p>",
+    "specials": "<p><strong>Hard to Kill:</strong> Reducing it to 0 Hits drives it away, but the Characters must apply the proper Method to defeat it, and even that might not end its existence for good. A Horror's Method has as many steps as its Specials on the Average Antagonist Table (3 at Rating 7).</p><p><strong>Absorb the Dead:</strong> If a ghost \"dies\" at the hand of the Horror, it gains +1 Hits.</p><p><strong>Insensate:</strong> Usually immune to the weaknesses of the living, such as disease, poison, charm and drowning. The Method may mean it remains vulnerable to one.</p><p><strong>Spread:</strong> Counts as two opponents, and so has two attacks per Moment.</p>",
+    "marks": ""
+  },
+  "prototypeToken": {
+    "name": "Horror",
+    "actorLink": false,
+    "disposition": -1,
+    "texture": {
+      "src": "icons/svg/terror.svg"
+    }
+  },
+  "items": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!actors!law5HyfZbFAyHZSu"
+}

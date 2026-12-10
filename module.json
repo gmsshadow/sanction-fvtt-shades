@@ -1,0 +1,45 @@
+{
+  "id": "sanction-shades",
+  "title": "In the Midst of Shades (Sanction Genre Setup)",
+  "description": "London, 1840, and the dead no longer move on. A complete Genre Setup for the Sanction system: Physical, Intellectual and Supernatural Resources, the Profession, Diversion and Awakening Lifepath, Decorum and lapses, Ha'penny, the Menagerie, The Method, Random Hooks, and the introductory adventure The End of It.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371"
+  },
+  "authors": [
+    { "name": "gmsshadow", "url": "https://github.com/gmsshadow" }
+  ],
+  "relationships": {
+    "systems": [
+      { "id": "sanction", "type": "system", "compatibility": { "minimum": "0.2.0" } }
+    ]
+  },
+  "packs": [
+    { "name": "genres", "label": "Shades: Genre Setup", "path": "packs/genres", "type": "Item", "system": "sanction", "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
+    { "name": "shades-journal", "label": "Shades: Genre Guide", "path": "packs/shades-journal", "type": "JournalEntry", "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
+    { "name": "shades-items", "label": "Shades: Abilities", "path": "packs/shades-items", "type": "Item", "system": "sanction", "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
+    { "name": "shades-tables", "label": "Shades: Tables", "path": "packs/shades-tables", "type": "RollTable", "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
+    { "name": "shades-npcs", "label": "Shades: Menagerie", "path": "packs/shades-npcs", "type": "Actor", "system": "sanction", "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" } },
+    { "name": "shades-macros", "label": "Shades: Macros", "path": "packs/shades-macros", "type": "Macro", "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
+    { "name": "shades-adventure", "label": "Shades: The End of It (GM)", "path": "packs/shades-adventure", "type": "JournalEntry", "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" } }
+  ],
+  "packFolders": [
+    {
+      "name": "In the Midst of Shades",
+      "sorting": "m",
+      "color": "#3b3f46",
+      "packs": ["genres", "shades-journal", "shades-items", "shades-tables", "shades-npcs", "shades-macros", "shades-adventure"]
+    }
+  ],
+  "media": [
+    { "type": "cover", "url": "modules/sanction-shades/assets/shades-cover.webp" },
+    { "type": "setup", "url": "modules/sanction-shades/assets/shades-cover.webp", "thumbnail": "modules/sanction-shades/assets/shades-cover-thumb.webp" }
+  ],
+  "url": "https://github.com/gmsshadow/sanction-fvtt-shades",
+  "manifest": "https://github.com/gmsshadow/sanction-fvtt-shades/releases/latest/download/module.json",
+  "download": "https://github.com/gmsshadow/sanction-fvtt-shades/releases/download/v0.1.0/sanction-shades.zip",
+  "license": "LICENSE.md",
+  "readme": "README.md",
+  "flags": {}
+}

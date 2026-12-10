@@ -1,0 +1,14 @@
+{
+  "_id": "zgOMXP3NCafmTtog",
+  "name": "The Method",
+  "type": "RollTable",
+  "sorting": "m",
+  "color": "#3b3f46",
+  "sort": 400,
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!folders!zgOMXP3NCafmTtog"
+}

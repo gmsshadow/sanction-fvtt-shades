@@ -1,0 +1,19 @@
+{
+  "_id": "XMmilsfES86J3Fqq",
+  "name": "Ciphers",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Puzzling",
+    "description": "<p>Familiarity with the common practices of encoding and decoding hidden messages in text.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!XMmilsfES86J3Fqq"
+}
