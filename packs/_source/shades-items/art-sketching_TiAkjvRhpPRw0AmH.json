@@ -1,0 +1,19 @@
+{
+  "_id": "TiAkjvRhpPRw0AmH",
+  "name": "Art (Sketching)",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Invention",
+    "description": ""
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!TiAkjvRhpPRw0AmH"
+}

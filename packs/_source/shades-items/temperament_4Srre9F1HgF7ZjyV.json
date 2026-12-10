@@ -1,0 +1,19 @@
+{
+  "_id": "4Srre9F1HgF7ZjyV",
+  "name": "Temperament",
+  "type": "ability",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "resource": "supernatural",
+    "negative": false,
+    "source": "Betrayal by trusted family or friend",
+    "description": "<p>Aura perception, alerting emotional imbalance or irregular behaviour.</p><p><em>Supernatural.</em> A Character can hold only one supernatural Ability.</p>"
+  },
+  "folder": "AlN3MOxTsaAfQYRn",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!4Srre9F1HgF7ZjyV"
+}

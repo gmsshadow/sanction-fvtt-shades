@@ -1,0 +1,19 @@
+{
+  "_id": "vmClH3IJxHyike84",
+  "name": "Animal Handling",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "",
+    "negative": false,
+    "source": "Explorer",
+    "description": "<p>Engaging with and simple training of animals.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!vmClH3IJxHyike84"
+}

@@ -1,0 +1,14 @@
+{
+  "_id": "AnKqihGfYaiiM0C4",
+  "name": "Random Hooks",
+  "type": "RollTable",
+  "sorting": "m",
+  "color": "#3b3f46",
+  "sort": 300,
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!folders!AnKqihGfYaiiM0C4"
+}

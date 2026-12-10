@@ -1,0 +1,19 @@
+{
+  "_id": "Tr0Bi9LtKoRnKvei",
+  "name": "Devices",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Invention",
+    "description": "<p>Familiarity with the assembly of gadgets and fittings supporting repair or deactivation.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!Tr0Bi9LtKoRnKvei"
+}

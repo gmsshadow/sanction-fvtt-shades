@@ -1,0 +1,19 @@
+{
+  "_id": "NG88p4ALKQjoueiA",
+  "name": "Begging",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "",
+    "negative": false,
+    "source": "Clergy",
+    "description": "<p>Exploiting the emotions of others to acquire something.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!NG88p4ALKQjoueiA"
+}

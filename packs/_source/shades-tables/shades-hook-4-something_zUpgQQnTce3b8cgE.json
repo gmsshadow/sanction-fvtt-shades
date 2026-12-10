@@ -1,0 +1,103 @@
+{
+  "_id": "zUpgQQnTce3b8cgE",
+  "name": "Shades: Hook 4. Something",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "description": "Random Hooks (p 19): roll some or all, or choose.",
+  "results": [
+    {
+      "_id": "Yh6CVN6odJvrVUY1",
+      "type": "text",
+      "name": "Art, Display; Artist",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!zUpgQQnTce3b8cgE.Yh6CVN6odJvrVUY1"
+    },
+    {
+      "_id": "Xky0p1SYTyz9u7eY",
+      "type": "text",
+      "name": "Valuable, Delivery; Courier",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!zUpgQQnTce3b8cgE.Xky0p1SYTyz9u7eY"
+    },
+    {
+      "_id": "wAZxSgdJsx7kvN3g",
+      "type": "text",
+      "name": "Crypt, Grave, Church; Minister",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!zUpgQQnTce3b8cgE.wAZxSgdJsx7kvN3g"
+    },
+    {
+      "_id": "GBLg3twCgE5cgKpR",
+      "type": "text",
+      "name": "Letter, Book, Library; Scholar",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!zUpgQQnTce3b8cgE.GBLg3twCgE5cgKpR"
+    },
+    {
+      "_id": "dEoNWhovOgMMBwWK",
+      "type": "text",
+      "name": "Residence, Lodging; Family",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!zUpgQQnTce3b8cgE.dEoNWhovOgMMBwWK"
+    },
+    {
+      "_id": "WR5UC1fgrXFWNiG9",
+      "type": "text",
+      "name": "Shop, Vault, Store; Shopkeeper",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!zUpgQQnTce3b8cgE.WR5UC1fgrXFWNiG9"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "folder": "AnKqihGfYaiiM0C4",
+  "_key": "!tables!zUpgQQnTce3b8cgE"
+}

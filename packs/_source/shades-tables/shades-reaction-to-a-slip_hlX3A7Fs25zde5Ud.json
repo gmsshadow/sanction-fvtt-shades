@@ -1,0 +1,89 @@
+{
+  "_id": "hlX3A7Fs25zde5Ud",
+  "name": "Shades: Reaction to a Slip",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "description": "Roll with the die Decorum was before it Stepped Down: from D10 to D8, roll 1d10 (p 9). Edit the formula to match.",
+  "results": [
+    {
+      "_id": "Mzwq6CuW0LBEetbA",
+      "type": "text",
+      "name": "Hostile",
+      "description": "No assault, but they treat the Character as a danger waiting to happen: they protect themselves and their loved ones, make distance, and may call the Police or rouse a mob.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!hlX3A7Fs25zde5Ud.Mzwq6CuW0LBEetbA"
+    },
+    {
+      "_id": "OsIezTlnNHwZ5EQd",
+      "type": "text",
+      "name": "Inhospitable",
+      "description": "Alarmed and unwelcoming. Word spreads; expect a Dismissive Behaviour.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        3
+      ],
+      "weight": 2,
+      "drawn": false,
+      "_key": "!tables.results!hlX3A7Fs25zde5Ud.OsIezTlnNHwZ5EQd"
+    },
+    {
+      "_id": "Bbr9FfRXEOtT59vF",
+      "type": "text",
+      "name": "Neutral",
+      "description": "Uneasy, but they keep it to themselves for now.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        7
+      ],
+      "weight": 4,
+      "drawn": false,
+      "_key": "!tables.results!hlX3A7Fs25zde5Ud.Bbr9FfRXEOtT59vF"
+    },
+    {
+      "_id": "NQMWUj5A6MAeMaLn",
+      "type": "text",
+      "name": "Amiable",
+      "description": "Puzzled, yet inclined to give the Character the benefit of the doubt.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        9
+      ],
+      "weight": 2,
+      "drawn": false,
+      "_key": "!tables.results!hlX3A7Fs25zde5Ud.NQMWUj5A6MAeMaLn"
+    },
+    {
+      "_id": "8hRqsRb947t2uNlD",
+      "type": "text",
+      "name": "Friendly",
+      "description": "Fascinated rather than frightened.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!hlX3A7Fs25zde5Ud.8hRqsRb947t2uNlD"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "folder": "9OXmH9li0VAdD5Oc",
+  "_key": "!tables!hlX3A7Fs25zde5Ud"
+}

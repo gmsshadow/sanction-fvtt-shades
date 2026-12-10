@@ -1,0 +1,75 @@
+{
+  "_id": "jiNb5L6pWc06URyD",
+  "name": "Shades: The Method, Ward",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d4",
+  "replacement": true,
+  "displayRoll": true,
+  "description": "Words have power. A true name, an inscribed sigil, a recited poem or a recreated argument might be enough, if events don't conspire to interrupt or drown out the ward.",
+  "results": [
+    {
+      "_id": "26RwO76kDekHKati",
+      "type": "text",
+      "name": "Ward: Name",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!jiNb5L6pWc06URyD.26RwO76kDekHKati"
+    },
+    {
+      "_id": "AAgXQnLVtnARTbVK",
+      "type": "text",
+      "name": "Ward: Sign",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!jiNb5L6pWc06URyD.AAgXQnLVtnARTbVK"
+    },
+    {
+      "_id": "R6FlkOWXDAAVnk7C",
+      "type": "text",
+      "name": "Ward: Incantation",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!jiNb5L6pWc06URyD.R6FlkOWXDAAVnk7C"
+    },
+    {
+      "_id": "iABEwI17kPbIV5UP",
+      "type": "text",
+      "name": "Ward: Sound",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!jiNb5L6pWc06URyD.iABEwI17kPbIV5UP"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "folder": "zgOMXP3NCafmTtog",
+  "_key": "!tables!jiNb5L6pWc06URyD"
+}

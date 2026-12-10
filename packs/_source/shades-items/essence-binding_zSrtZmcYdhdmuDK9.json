@@ -1,0 +1,19 @@
+{
+  "_id": "zSrtZmcYdhdmuDK9",
+  "name": "Essence Binding",
+  "type": "ability",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "resource": "supernatural",
+    "negative": false,
+    "source": "Double-crossed searching for a valuable item",
+    "description": "<p>Uncanny pull toward a specific object with which you have previously had contact.</p><p><em>Supernatural.</em> A Character can hold only one supernatural Ability.</p>"
+  },
+  "folder": "AlN3MOxTsaAfQYRn",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!zSrtZmcYdhdmuDK9"
+}

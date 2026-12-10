@@ -1,0 +1,19 @@
+{
+  "_id": "YjWtHpJLGIw7kD10",
+  "name": "Occult",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Antiquarian",
+    "description": "<p>Familiarity with the practises and paraphernalia used by secret societies, sects and folk magicians.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!YjWtHpJLGIw7kD10"
+}

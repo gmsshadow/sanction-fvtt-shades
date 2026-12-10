@@ -1,0 +1,19 @@
+{
+  "_id": "lXqUJAb3EFSTFDym",
+  "name": "Perform (Dance)",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "physical",
+    "negative": false,
+    "source": "Hospitality",
+    "description": ""
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!lXqUJAb3EFSTFDym"
+}

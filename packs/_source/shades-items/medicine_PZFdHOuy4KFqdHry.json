@@ -1,0 +1,19 @@
+{
+  "_id": "PZFdHOuy4KFqdHry",
+  "name": "Medicine",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Doctor",
+    "description": "<p>Use of drugs, tools and basic procedures to alleviate pain, invigorate, and cure simple ills.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!PZFdHOuy4KFqdHry"
+}

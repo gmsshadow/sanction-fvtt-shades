@@ -1,0 +1,19 @@
+{
+  "_id": "naxQDp7vNc2eg9gC",
+  "name": "Research",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Journalist",
+    "description": "<p>Practice in using varied sources in the acquisition, catalogue and summary of information.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!naxQDp7vNc2eg9gC"
+}

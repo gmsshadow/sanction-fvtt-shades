@@ -1,0 +1,19 @@
+{
+  "_id": "mLa9SweywfNoCX6t",
+  "name": "Intimidation",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "",
+    "negative": false,
+    "source": "Military Officer",
+    "description": ""
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!mLa9SweywfNoCX6t"
+}

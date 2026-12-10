@@ -1,0 +1,19 @@
+{
+  "_id": "TSlK7QZmcyt9az8A",
+  "name": "Scour",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Mudlarking",
+    "description": "<p>Approaching a search through the focused scanning of a small area for fine details.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!TSlK7QZmcyt9az8A"
+}

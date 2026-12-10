@@ -1,0 +1,19 @@
+{
+  "_id": "L0S3W3y4crjDnbD5",
+  "name": "Debate",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "",
+    "negative": false,
+    "source": "Antiquarian",
+    "description": ""
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!L0S3W3y4crjDnbD5"
+}

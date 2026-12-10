@@ -1,0 +1,19 @@
+{
+  "_id": "3zuZJVU0rDnLS20x",
+  "name": "Science (type)",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Doctor",
+    "description": "<p>Knowledge and application of one of the sciences (choose) common to the period.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!3zuZJVU0rDnLS20x"
+}

@@ -1,0 +1,19 @@
+{
+  "_id": "nvcFRxDlH2l6H9gp",
+  "name": "Visitation",
+  "type": "ability",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "resource": "supernatural",
+    "negative": false,
+    "source": "Arrogant indifference to an eerie warning",
+    "description": "<p>Communion with local spirits in casual conversation; otherworldly gossip.</p><p><em>Supernatural.</em> A Character can hold only one supernatural Ability.</p>"
+  },
+  "folder": "AlN3MOxTsaAfQYRn",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!nvcFRxDlH2l6H9gp"
+}

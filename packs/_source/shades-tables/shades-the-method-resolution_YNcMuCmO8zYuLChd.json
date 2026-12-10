@@ -1,0 +1,75 @@
+{
+  "_id": "YNcMuCmO8zYuLChd",
+  "name": "Shades: The Method, Resolution",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d4",
+  "replacement": true,
+  "displayRoll": true,
+  "description": "A contract or spit-and-handshake agreement remains outstanding or has fallen into a long-standing dispute.",
+  "results": [
+    {
+      "_id": "N6p7s7bUh64cN3oz",
+      "type": "text",
+      "name": "Resolution: Debt",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!YNcMuCmO8zYuLChd.N6p7s7bUh64cN3oz"
+    },
+    {
+      "_id": "gIW8L9GFEK5UJUpx",
+      "type": "text",
+      "name": "Resolution: Bond",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!YNcMuCmO8zYuLChd.gIW8L9GFEK5UJUpx"
+    },
+    {
+      "_id": "aRDR5DF6bS0fHjCf",
+      "type": "text",
+      "name": "Resolution: Task",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!YNcMuCmO8zYuLChd.aRDR5DF6bS0fHjCf"
+    },
+    {
+      "_id": "8PjJJeg0fH48JP10",
+      "type": "text",
+      "name": "Resolution: Ownership",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!YNcMuCmO8zYuLChd.8PjJJeg0fH48JP10"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "folder": "zgOMXP3NCafmTtog",
+  "_key": "!tables!YNcMuCmO8zYuLChd"
+}

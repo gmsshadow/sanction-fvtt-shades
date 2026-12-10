@@ -1,0 +1,19 @@
+{
+  "_id": "yRKGNFeDfNVJxKZv",
+  "name": "Shades: Roll Decorum",
+  "type": "script",
+  "img": "icons/svg/eye.svg",
+  "command": "// Roll Decorum for every selected token's character (or your own character).\nconst genre = game.sanction.getGenre();\nconst el = genre.elements.find(e => e.key === \"decorum\");\nif (!el) return ui.notifications.warn(\"The active genre has no Decorum. Make In the Midst of Shades active first.\");\nconst actors = canvas.tokens?.controlled.map(t => t.actor).filter(a => a?.type === \"character\") ?? [];\nif (!actors.length && game.user.character) actors.push(game.user.character);\nif (!actors.length) return ui.notifications.warn(\"Select one or more character tokens.\");\nfor (const actor of actors) {\n  await game.sanction.rolls.rollTrackDie({ actor, element: el, step: actor.elementState(el).step, target: el.target, path: \"system.elements.decorum.step\" });\n}",
+  "scope": "global",
+  "author": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!macros!yRKGNFeDfNVJxKZv"
+}

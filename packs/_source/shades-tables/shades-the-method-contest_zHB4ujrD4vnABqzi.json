@@ -1,0 +1,75 @@
+{
+  "_id": "zHB4ujrD4vnABqzi",
+  "name": "Shades: The Method, Contest",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d4",
+  "replacement": true,
+  "displayRoll": true,
+  "description": "The Characters must confound the Horror to best it, like casting rice before a vampire or out-riddling the Sphinx.",
+  "results": [
+    {
+      "_id": "OWEQnjdm0tJrFCxd",
+      "type": "text",
+      "name": "Contest: Riddle",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!zHB4ujrD4vnABqzi.OWEQnjdm0tJrFCxd"
+    },
+    {
+      "_id": "RjmiRIApZ4rDW3FD",
+      "type": "text",
+      "name": "Contest: Challenge",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!zHB4ujrD4vnABqzi.RjmiRIApZ4rDW3FD"
+    },
+    {
+      "_id": "En4yJz5zP2T1vCYL",
+      "type": "text",
+      "name": "Contest: Scholarly/Folklore",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!zHB4ujrD4vnABqzi.En4yJz5zP2T1vCYL"
+    },
+    {
+      "_id": "gRh8yU3fmp3MLCW9",
+      "type": "text",
+      "name": "Contest: Personal",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!zHB4ujrD4vnABqzi.gRh8yU3fmp3MLCW9"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "folder": "zgOMXP3NCafmTtog",
+  "_key": "!tables!zHB4ujrD4vnABqzi"
+}

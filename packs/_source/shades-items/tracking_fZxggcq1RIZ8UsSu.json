@@ -1,0 +1,19 @@
+{
+  "_id": "fZxggcq1RIZ8UsSu",
+  "name": "Tracking",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Travel",
+    "description": ""
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!fZxggcq1RIZ8UsSu"
+}

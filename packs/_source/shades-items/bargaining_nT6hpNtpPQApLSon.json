@@ -1,0 +1,19 @@
+{
+  "_id": "nT6hpNtpPQApLSon",
+  "name": "Bargaining",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "",
+    "negative": false,
+    "source": "Bureaucracy",
+    "description": "<p>Reaching agreement on an outcome of common value to all parties involved.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!nT6hpNtpPQApLSon"
+}

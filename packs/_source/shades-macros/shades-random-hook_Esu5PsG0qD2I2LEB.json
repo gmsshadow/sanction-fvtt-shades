@@ -1,0 +1,19 @@
+{
+  "_id": "Esu5PsG0qD2I2LEB",
+  "name": "Shades: Random Hook",
+  "type": "script",
+  "img": "icons/svg/book.svg",
+  "command": "// Roll on every Random Hooks table (Shades p 19) and post the results together.\nconst ids = [\"Compendium.sanction-shades.shades-tables.RollTable.apCmS14YKGcSFfLZ\",\"Compendium.sanction-shades.shades-tables.RollTable.pDXl3EAlFeqbCJiQ\",\"Compendium.sanction-shades.shades-tables.RollTable.qPfr07z1BLj2uFx0\",\"Compendium.sanction-shades.shades-tables.RollTable.zUpgQQnTce3b8cgE\",\"Compendium.sanction-shades.shades-tables.RollTable.nyhXTAAm6HmyFW0L\",\"Compendium.sanction-shades.shades-tables.RollTable.HfgEfbBupEM8CraW\"];\nconst lines = [];\nfor (const uuid of ids) {\n  const table = await fromUuid(uuid);\n  if (!table) continue;\n  const { results, roll } = await table.roll();\n  const label = table.name.replace(/^Shades: Hook \\d+\\. /, \"\");\n  lines.push(`<li><strong>${label}</strong> (${roll.total}): ${results.map(r => r.name ?? r.text).join(\", \")}</li>`);\n}\nChatMessage.create({ content: `<h3>Random Hook</h3><ul>${lines.join(\"\")}</ul>`, whisper: ChatMessage.getWhisperRecipients(\"GM\") });",
+  "scope": "global",
+  "author": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!macros!Esu5PsG0qD2I2LEB"
+}

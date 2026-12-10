@@ -1,0 +1,159 @@
+{
+  "_id": "dVTnGoQhA5gNWq0f",
+  "name": "Shades: Diversion ♥",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "description": "An off-the-clock pursuit (p 6).",
+  "results": [
+    {
+      "_id": "6pxb38I4s1PNPyod",
+      "type": "text",
+      "name": "Invention",
+      "description": "<em>Devices, Craft (Smithing), Art (Sketching)</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!dVTnGoQhA5gNWq0f.6pxb38I4s1PNPyod"
+    },
+    {
+      "_id": "kYDsu9M4XBisiLCv",
+      "type": "text",
+      "name": "Bureaucracy",
+      "description": "<em>Accounting, Ridicule, Bargaining</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!dVTnGoQhA5gNWq0f.kYDsu9M4XBisiLCv"
+    },
+    {
+      "_id": "IGVysWcx0CuakfT3",
+      "type": "text",
+      "name": "Mudlarking",
+      "description": "<em>Antiques, Activity, Scour</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!dVTnGoQhA5gNWq0f.IGVysWcx0CuakfT3"
+    },
+    {
+      "_id": "iVNa5QXbE161IfrW",
+      "type": "text",
+      "name": "Hospitality",
+      "description": "<em>Brewing, Perform (Dance), Carousing</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!dVTnGoQhA5gNWq0f.iVNa5QXbE161IfrW"
+    },
+    {
+      "_id": "haTFJ3iHC6N8R0zf",
+      "type": "text",
+      "name": "Puzzling",
+      "description": "<em>Ciphers, Recreation, Signs</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!dVTnGoQhA5gNWq0f.haTFJ3iHC6N8R0zf"
+    },
+    {
+      "_id": "biuDDg3nDBI7W2ln",
+      "type": "text",
+      "name": "Fencing",
+      "description": "<em>Forgery, Infiltration, Gammon</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!dVTnGoQhA5gNWq0f.biuDDg3nDBI7W2ln"
+    },
+    {
+      "_id": "ceqoVskBSWxutnIn",
+      "type": "text",
+      "name": "Parties",
+      "description": "<em>Connoisseur, Perform (Acting), Gambling</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!dVTnGoQhA5gNWq0f.ceqoVskBSWxutnIn"
+    },
+    {
+      "_id": "AiCuNGdSi2jkHVh9",
+      "type": "text",
+      "name": "Tradition",
+      "description": "<em>Natural History, Craft (Handicraft), Folklore</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!dVTnGoQhA5gNWq0f.AiCuNGdSi2jkHVh9"
+    },
+    {
+      "_id": "uZvn08Ep7tzFEE51",
+      "type": "text",
+      "name": "Cunning Ways",
+      "description": "<em>Remedies, Foraging, Animal Care</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!dVTnGoQhA5gNWq0f.uZvn08Ep7tzFEE51"
+    },
+    {
+      "_id": "oWohKLF0ACLSCzM0",
+      "type": "text",
+      "name": "Travel",
+      "description": "<em>Tracking, Boating or Riding, Navigation (Rural)</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!dVTnGoQhA5gNWq0f.oWohKLF0ACLSCzM0"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "folder": "XjkIQID4PpdDVSdW",
+  "_key": "!tables!dVTnGoQhA5gNWq0f"
+}

@@ -1,0 +1,19 @@
+{
+  "_id": "HFK3khxpHp09H4n8",
+  "name": "Disguise",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "",
+    "negative": false,
+    "source": "Ruinous case of mistaken identity",
+    "description": ""
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!HFK3khxpHp09H4n8"
+}

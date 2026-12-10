@@ -1,0 +1,13 @@
+{
+  "_id": "LyeReQnkmqYhueKE",
+  "name": "Abilities",
+  "type": "Item",
+  "sorting": "a",
+  "color": "#3b3f46",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!folders!LyeReQnkmqYhueKE"
+}

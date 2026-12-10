@@ -1,0 +1,19 @@
+{
+  "_id": "DKOpjugapd7qsPCY",
+  "name": "Ridicule",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "",
+    "negative": false,
+    "source": "Bureaucracy",
+    "description": "<p>Distraction or coercion through derisory language and mockery of a person or thing.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!DKOpjugapd7qsPCY"
+}

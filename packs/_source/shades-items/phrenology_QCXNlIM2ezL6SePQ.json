@@ -1,0 +1,19 @@
+{
+  "_id": "QCXNlIM2ezL6SePQ",
+  "name": "Phrenology",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Inauspicious discovery of a murder weapon",
+    "description": "<p>Skill in the identification and measurement of cranial bumps as a prediction of physical and mental health.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!QCXNlIM2ezL6SePQ"
+}

@@ -1,0 +1,19 @@
+{
+  "_id": "WsSl0YNMREean2tF",
+  "name": "Visions",
+  "type": "ability",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "resource": "supernatural",
+    "negative": false,
+    "source": "Calamitous lack of focus and awareness",
+    "description": "<p>Sensory attunement to perceive fragments of awareness about people or locations beyond natural range.</p><p><em>Supernatural.</em> A Character can hold only one supernatural Ability.</p>"
+  },
+  "folder": "AlN3MOxTsaAfQYRn",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!WsSl0YNMREean2tF"
+}

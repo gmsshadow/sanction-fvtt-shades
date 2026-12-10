@@ -1,0 +1,19 @@
+{
+  "_id": "UslKbJENyEmuSlEH",
+  "name": "Sports (type)",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "physical",
+    "negative": false,
+    "source": "Gentry",
+    "description": ""
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!UslKbJENyEmuSlEH"
+}

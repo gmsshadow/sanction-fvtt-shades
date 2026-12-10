@@ -1,0 +1,19 @@
+{
+  "_id": "ODJTWZAS84ovbGCz",
+  "name": "Militaria",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Military Officer",
+    "description": "<p>Study of the conflicts, commanders, units, and weapons of modern and classical warfare.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!ODJTWZAS84ovbGCz"
+}

@@ -1,0 +1,103 @@
+{
+  "_id": "nyhXTAAm6HmyFW0L",
+  "name": "Shades: Hook 5. Where",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "description": "Random Hooks (p 19): roll some or all, or choose.",
+  "results": [
+    {
+      "_id": "BZLBLJj9fRItQUpP",
+      "type": "text",
+      "name": "Tavern or Coaching Inn",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!nyhXTAAm6HmyFW0L.BZLBLJj9fRItQUpP"
+    },
+    {
+      "_id": "10XXEQvNuJ0CdZNM",
+      "type": "text",
+      "name": "Slums, Den or Workhouse",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!nyhXTAAm6HmyFW0L.10XXEQvNuJ0CdZNM"
+    },
+    {
+      "_id": "jS02dN35SIj6j89b",
+      "type": "text",
+      "name": "Street corner or Sewer tunnel",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!nyhXTAAm6HmyFW0L.jS02dN35SIj6j89b"
+    },
+    {
+      "_id": "YpIZAvqOAZgFJbU5",
+      "type": "text",
+      "name": "Shop, Storehouse or Guild Hall",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!nyhXTAAm6HmyFW0L.YpIZAvqOAZgFJbU5"
+    },
+    {
+      "_id": "z1Qq0YQ1UxzUC2dR",
+      "type": "text",
+      "name": "Residence, Shelter or Home Town",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!nyhXTAAm6HmyFW0L.z1Qq0YQ1UxzUC2dR"
+    },
+    {
+      "_id": "3AkpX1oUFVvsiFpj",
+      "type": "text",
+      "name": "Church or Grand Hall",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!nyhXTAAm6HmyFW0L.3AkpX1oUFVvsiFpj"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "folder": "AnKqihGfYaiiM0C4",
+  "_key": "!tables!nyhXTAAm6HmyFW0L"
+}

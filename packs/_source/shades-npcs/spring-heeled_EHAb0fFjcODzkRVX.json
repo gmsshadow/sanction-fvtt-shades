@@ -1,0 +1,73 @@
+{
+  "_id": "EHAb0fFjcODzkRVX",
+  "name": "Spring-heeled",
+  "type": "npc",
+  "img": "icons/svg/cowled.svg",
+  "system": {
+    "hits": {
+      "value": 3,
+      "max": 3
+    },
+    "potency": -1,
+    "potencyNote": "",
+    "resistance": 1,
+    "rating": 2,
+    "attacks": 1,
+    "disposition": {
+      "reaction": "Hostile",
+      "attitude": "Overwhelm",
+      "manner": "Hustling"
+    },
+    "hitResolution": {
+      "formula": "1d8",
+      "rows": [
+        {
+          "min": 1,
+          "max": 2,
+          "suit": "hearts",
+          "action": "Distract",
+          "effect": "Take a Chance: [1-2] Bleeding, [3-6] Make Distance."
+        },
+        {
+          "min": 3,
+          "max": 4,
+          "suit": "clubs",
+          "action": "Strangle",
+          "effect": "Take a Chance: [1-3] Bleeding and Choking, [4-6] Choking."
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "suit": "diamonds",
+          "action": "Shredder",
+          "effect": "Take a Chance: [1-4] 1 Hit, [5-6] Bleeding."
+        },
+        {
+          "min": 7,
+          "max": 8,
+          "suit": "spades",
+          "action": "Iron Claw",
+          "effect": "1 Hit. Take a Chance: [1-2] Bleeding, [3-6] no additional effect."
+        }
+      ]
+    },
+    "description": "<p>A cloaked figure, reputed to have eyes like balls of fire and hands like icy claws, able to bound across rooftops. Cowled with a bear fur cloak lined with mail.</p>",
+    "specials": "<p><strong>Urban Terror:</strong> Spring-heeled have the benefit of rampant rumour and folklore. Any Challenge to track or trail a member of the cult suffers a double Step Down.</p><p><strong>Expertise:</strong> The Spring-heeled possess Traversing, Street Savvy and Navigation (Urban), negating the benefit for anyone who Challenges them with the same Abilities and leaving those without at a Step Down.</p><p><strong>Wealth:</strong> Drawn from nobility, the Spring-heeled sway NPCs to aid them with the gift of coin and cannot themselves be swayed with bribery.</p>",
+    "marks": ""
+  },
+  "prototypeToken": {
+    "name": "Spring-heeled",
+    "actorLink": false,
+    "disposition": -1,
+    "texture": {
+      "src": "icons/svg/cowled.svg"
+    }
+  },
+  "items": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!actors!EHAb0fFjcODzkRVX"
+}

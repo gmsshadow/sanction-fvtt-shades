@@ -1,0 +1,159 @@
+{
+  "_id": "s0nONGH9iIpioyXH",
+  "name": "Shades: Awakening ♠",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "description": "The near death experience. The first Ability is supernatural (p 6).",
+  "results": [
+    {
+      "_id": "OJaZfABuk1vVuNin",
+      "type": "text",
+      "name": "Target of violent street crime",
+      "description": "<em>Danger Sense, Surveillance</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!s0nONGH9iIpioyXH.OJaZfABuk1vVuNin"
+    },
+    {
+      "_id": "qslMFnnGoXquTEdS",
+      "type": "text",
+      "name": "Wrong place, wrong time, wrong whatchamacallit",
+      "description": "<em>Fortune Telling, Prepared</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!s0nONGH9iIpioyXH.qslMFnnGoXquTEdS"
+    },
+    {
+      "_id": "rOJspJZdjoqxCmc8",
+      "type": "text",
+      "name": "Inauspicious discovery of a murder weapon",
+      "description": "<em>History's Touch, Phrenology</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!s0nONGH9iIpioyXH.rOJspJZdjoqxCmc8"
+    },
+    {
+      "_id": "P63XXEBY11JuVLHA",
+      "type": "text",
+      "name": "Double-crossed searching for a valuable item",
+      "description": "<em>Essence Binding, Sleight of Hand</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!s0nONGH9iIpioyXH.P63XXEBY11JuVLHA"
+    },
+    {
+      "_id": "FYuenrsj7r1akpPJ",
+      "type": "text",
+      "name": "Calamitous lack of focus and awareness",
+      "description": "<em>Visions, Signaling</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!s0nONGH9iIpioyXH.FYuenrsj7r1akpPJ"
+    },
+    {
+      "_id": "eXMukFKtHr8WhN9H",
+      "type": "text",
+      "name": "Arrogant indifference to an eerie warning",
+      "description": "<em>Visitation, Provoke</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!s0nONGH9iIpioyXH.eXMukFKtHr8WhN9H"
+    },
+    {
+      "_id": "umXhkglgzixwDujH",
+      "type": "text",
+      "name": "Ruinous case of mistaken identity",
+      "description": "<em>Warding, Disguise</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!s0nONGH9iIpioyXH.umXhkglgzixwDujH"
+    },
+    {
+      "_id": "moI7Y3ofXDtRAtBE",
+      "type": "text",
+      "name": "Indelicate surgical intervention",
+      "description": "<em>Well-being, Anatomy</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!s0nONGH9iIpioyXH.moI7Y3ofXDtRAtBE"
+    },
+    {
+      "_id": "Asc9m0y36urYo6jt",
+      "type": "text",
+      "name": "Unforeseen scare inducing disaster",
+      "description": "<em>Spirit, Sneaking</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!s0nONGH9iIpioyXH.Asc9m0y36urYo6jt"
+    },
+    {
+      "_id": "vl4NGTEv4oIMztTP",
+      "type": "text",
+      "name": "Betrayal by trusted family or friend",
+      "description": "<em>Temperament, Ministration</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!s0nONGH9iIpioyXH.vl4NGTEv4oIMztTP"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "folder": "XjkIQID4PpdDVSdW",
+  "_key": "!tables!s0nONGH9iIpioyXH"
+}

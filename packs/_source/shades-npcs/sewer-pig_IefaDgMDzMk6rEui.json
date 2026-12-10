@@ -1,0 +1,73 @@
+{
+  "_id": "IefaDgMDzMk6rEui",
+  "name": "Sewer Pig",
+  "type": "npc",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+    "hits": {
+      "value": 2,
+      "max": 2
+    },
+    "potency": 0,
+    "potencyNote": "",
+    "resistance": 0,
+    "rating": 1,
+    "attacks": 1,
+    "disposition": {
+      "reaction": "Hostile",
+      "attitude": "Overwhelm",
+      "manner": "Hustling"
+    },
+    "hitResolution": {
+      "formula": "1d8",
+      "rows": [
+        {
+          "min": 1,
+          "max": 2,
+          "suit": "hearts",
+          "action": "Terrifying",
+          "effect": "An ear-splitting squeal. Target makes an INTELLECTUAL Challenge, F: can move or take an action on their next turn, but not both."
+        },
+        {
+          "min": 3,
+          "max": 4,
+          "suit": "clubs",
+          "action": "Charge",
+          "effect": "PHYSICAL Challenge, F: Knocked Prone."
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "suit": "diamonds",
+          "action": "Hooked",
+          "effect": "A tusk caught in the flesh. Target is Bleeding and unable to act until they make a successful PHYSICAL Challenge on their action, or choose to suffer 1 Hit."
+        },
+        {
+          "min": 7,
+          "max": 8,
+          "suit": "spades",
+          "action": "Gored",
+          "effect": "1 Hit, Bleeding."
+        }
+      ]
+    },
+    "description": "<p>Monstrously large, black-furred hogs, as ravenous and ferocious as they are numerous.</p>",
+    "specials": "<p><strong>Mother!:</strong> Each Moment, Take a Chance (1d4). F: a new Sewer Pig arrives. The brood fight with increased ferocity: Potency +1, and Hits +1 per additional Sewer Pig.</p><p><strong>Swine Flu:</strong> A PHYSICAL Challenge by anyone wounded. F: Swine Flu (fever, lethargy; ulcers). Step Down on PHYSICAL Challenges until cured.</p><p><strong>Swim:</strong> Excellent swimmers. Able to move and attack freely on both water and land.</p>",
+    "marks": ""
+  },
+  "prototypeToken": {
+    "name": "Sewer Pig",
+    "actorLink": false,
+    "disposition": -1,
+    "texture": {
+      "src": "icons/svg/pawprint.svg"
+    }
+  },
+  "items": [],
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!actors!IefaDgMDzMk6rEui"
+}

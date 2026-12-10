@@ -1,0 +1,19 @@
+{
+  "_id": "qWvuQEoEwQ0SnCbs",
+  "name": "Remedies",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Cunning Ways",
+    "description": "<p>Gathering, preparation and application of natural curatives to treat ailments and afflictions.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!qWvuQEoEwQ0SnCbs"
+}

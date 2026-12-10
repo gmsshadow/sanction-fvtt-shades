@@ -1,0 +1,103 @@
+{
+  "_id": "NDODkI5uv8AIzmnK",
+  "name": "Shades: The Method",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "description": "How to banish a Horror for good (p 21). Roll once per step of the Method, then roll its kicker.",
+  "results": [
+    {
+      "_id": "2DluD8Hcy3faySkI",
+      "type": "text",
+      "name": "Destroy",
+      "description": "Something anchors the Horror here, and only deliberate disconnection breaks the link: getting rid of an object completely, like chopping down a tree or burning a skeleton, or disconnecting it, like sanctifying a desecrated church.<br><em>1d4: 1, Keepsake; 2, Place; 3, Plant; 4, Remains</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!NDODkI5uv8AIzmnK.2DluD8Hcy3faySkI"
+    },
+    {
+      "_id": "BMTgPSyhnjQ2C3Lj",
+      "type": "text",
+      "name": "Ward",
+      "description": "Words have power. A true name, an inscribed sigil, a recited poem or a recreated argument might be enough, if events don't conspire to interrupt or drown out the ward.<br><em>1d4: 1, Name; 2, Sign; 3, Incantation; 4, Sound</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!NDODkI5uv8AIzmnK.BMTgPSyhnjQ2C3Lj"
+    },
+    {
+      "_id": "SsxqrDYwwkzR5pXj",
+      "type": "text",
+      "name": "Contest",
+      "description": "The Characters must confound the Horror to best it, like casting rice before a vampire or out-riddling the Sphinx.<br><em>1d4: 1, Riddle; 2, Challenge; 3, Scholarly/Folklore; 4, Personal</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!NDODkI5uv8AIzmnK.SsxqrDYwwkzR5pXj"
+    },
+    {
+      "_id": "XX7z4VPFRwkkhQ0o",
+      "type": "text",
+      "name": "Resolution",
+      "description": "A contract or spit-and-handshake agreement remains outstanding or has fallen into a long-standing dispute.<br><em>1d4: 1, Debt; 2, Bond; 3, Task; 4, Ownership</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!NDODkI5uv8AIzmnK.XX7z4VPFRwkkhQ0o"
+    },
+    {
+      "_id": "lQeHrr8F3ypjMfKE",
+      "type": "text",
+      "name": "Recover",
+      "description": "Loss burdens; restoring it means an arduous search for a needle in a haystack: a gift, a reward, a picture or a lost pledge.<br><em>1d4: 1, Object; 2, Keepsake; 3, Contract; 4, Memory</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!NDODkI5uv8AIzmnK.lQeHrr8F3ypjMfKE"
+    },
+    {
+      "_id": "egj7zBVVH7UEr8KE",
+      "type": "text",
+      "name": "Disperse",
+      "description": "The ritual needs an item that touches, strikes or is scattered over the target: their grave dirt, an upturned horseshoe, a special blade.<br><em>1d4: 1, Weapon; 2, Symbol; 3, Gift; 4, Element (choose)</em>",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!NDODkI5uv8AIzmnK.egj7zBVVH7UEr8KE"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "folder": "zgOMXP3NCafmTtog",
+  "_key": "!tables!NDODkI5uv8AIzmnK"
+}

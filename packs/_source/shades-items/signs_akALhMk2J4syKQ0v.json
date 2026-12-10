@@ -1,0 +1,19 @@
+{
+  "_id": "akALhMk2J4syKQ0v",
+  "name": "Signs",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Puzzling",
+    "description": "<p>Familiarity with the practices of certain groups and guilds to communicate through abstract symbols and markings.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!akALhMk2J4syKQ0v"
+}

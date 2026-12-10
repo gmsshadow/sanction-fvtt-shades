@@ -1,0 +1,19 @@
+{
+  "_id": "TZyk55sEBE6pruwA",
+  "name": "Navigation (Urban)",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Bobby",
+    "description": ""
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!TZyk55sEBE6pruwA"
+}

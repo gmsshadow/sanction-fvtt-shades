@@ -1,0 +1,19 @@
+{
+  "_id": "ICFGHwVDUgL3Txso",
+  "name": "Warding",
+  "type": "ability",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "resource": "supernatural",
+    "negative": false,
+    "source": "Ruinous case of mistaken identity",
+    "description": "<p>Establishing temporary concealment or diversion from the eavesdropping or awareness of a single otherworldly entity.</p><p><em>Supernatural.</em> A Character can hold only one supernatural Ability.</p>"
+  },
+  "folder": "AlN3MOxTsaAfQYRn",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!ICFGHwVDUgL3Txso"
+}

@@ -1,0 +1,19 @@
+{
+  "_id": "QRFz29nvv0KDNllw",
+  "name": "Well-being",
+  "type": "ability",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "resource": "supernatural",
+    "negative": false,
+    "source": "Indelicate surgical intervention",
+    "description": "<p>Aura perception, alerting physical compromise or imbalance.</p><p><em>Supernatural.</em> A Character can hold only one supernatural Ability.</p>"
+  },
+  "folder": "AlN3MOxTsaAfQYRn",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!QRFz29nvv0KDNllw"
+}

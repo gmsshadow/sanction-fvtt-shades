@@ -1,0 +1,19 @@
+{
+  "_id": "Ceb7qqAOTJlLSAd1",
+  "name": "Infiltration",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "physical",
+    "negative": false,
+    "source": "Fencing",
+    "description": ""
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!Ceb7qqAOTJlLSAd1"
+}

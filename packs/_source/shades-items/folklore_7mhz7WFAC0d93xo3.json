@@ -1,0 +1,19 @@
+{
+  "_id": "7mhz7WFAC0d93xo3",
+  "name": "Folklore",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Tradition",
+    "description": ""
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!7mhz7WFAC0d93xo3"
+}

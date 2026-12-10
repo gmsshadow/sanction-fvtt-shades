@@ -1,0 +1,75 @@
+{
+  "_id": "BxyCAKydMF2WHjr2",
+  "name": "Shades: The Method, Destroy",
+  "img": "icons/svg/d20-grey.svg",
+  "formula": "1d4",
+  "replacement": true,
+  "displayRoll": true,
+  "description": "Something anchors the Horror here, and only deliberate disconnection breaks the link: getting rid of an object completely, like chopping down a tree or burning a skeleton, or disconnecting it, like sanctifying a desecrated church.",
+  "results": [
+    {
+      "_id": "r7LOmeVDrgyvUww5",
+      "type": "text",
+      "name": "Destroy: Keepsake",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!BxyCAKydMF2WHjr2.r7LOmeVDrgyvUww5"
+    },
+    {
+      "_id": "gOysMEuzPe2T3GRm",
+      "type": "text",
+      "name": "Destroy: Place",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!BxyCAKydMF2WHjr2.gOysMEuzPe2T3GRm"
+    },
+    {
+      "_id": "BA1x8NjbSN2DVSP2",
+      "type": "text",
+      "name": "Destroy: Plant",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!BxyCAKydMF2WHjr2.BA1x8NjbSN2DVSP2"
+    },
+    {
+      "_id": "gdIAYf1INQEhsdNz",
+      "type": "text",
+      "name": "Destroy: Remains",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "_key": "!tables.results!BxyCAKydMF2WHjr2.gdIAYf1INQEhsdNz"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "folder": "zgOMXP3NCafmTtog",
+  "_key": "!tables!BxyCAKydMF2WHjr2"
+}

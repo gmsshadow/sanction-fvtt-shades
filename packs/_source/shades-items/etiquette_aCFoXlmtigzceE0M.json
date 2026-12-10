@@ -1,0 +1,19 @@
+{
+  "_id": "aCFoXlmtigzceE0M",
+  "name": "Etiquette",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "",
+    "negative": false,
+    "source": "Gentry",
+    "description": "<p>Appreciation of the common behaviours associated with a given culture or social class.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!aCFoXlmtigzceE0M"
+}

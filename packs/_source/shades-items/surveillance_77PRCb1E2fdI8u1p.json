@@ -1,0 +1,19 @@
+{
+  "_id": "77PRCb1E2fdI8u1p",
+  "name": "Surveillance",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "intellectual",
+    "negative": false,
+    "source": "Target of violent street crime",
+    "description": ""
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!77PRCb1E2fdI8u1p"
+}

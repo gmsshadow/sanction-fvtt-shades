@@ -1,0 +1,19 @@
+{
+  "_id": "wkqHMyip4CI3GZ5j",
+  "name": "Traversing",
+  "type": "ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "resource": "physical",
+    "negative": false,
+    "source": "Bobby",
+    "description": "<p>Discipline in the fast and efficient movement between two points, without assistance or special equipment.</p>"
+  },
+  "folder": "LyeReQnkmqYhueKE",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!items!wkqHMyip4CI3GZ5j"
+}

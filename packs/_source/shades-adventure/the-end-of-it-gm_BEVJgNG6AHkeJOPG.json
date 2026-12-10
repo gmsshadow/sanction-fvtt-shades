@@ -1,0 +1,105 @@
+{
+  "_id": "BEVJgNG6AHkeJOPG",
+  "name": "The End of It (GM)",
+  "pages": [
+    {
+      "_id": "zrDu6PADKuuoo6Vh",
+      "name": "Overview",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>An introductory investigation for one 3 to 4 hour session, set around Lombard Street and Fenchurch Street in the City of London (p 25).</p>\n<p><strong>The dilemma:</strong> a Horror is feasting on lost souls near the church of All Hallows Staining, claiming them through the keepsakes their loved ones leave on their graves.</p>\n<p><strong>The task:</strong> retrieve a lost fob watch from the Horror to save the soul of Jasper Morley.</p>\n<p><strong>Deep background:</strong> the Horror seeped into the disused crypt beneath All Hallows Staining, a hideout of the swell mobster Whitestaff and his thieving orphans. Whatever they promised one another, Whitestaff's crew now steal keepsakes from local graves, and the Horror uses them to drag the trapped dead to their doom. The deceased moneylender Jasper Morley is next.</p>\n<p><strong>Key locations:</strong> George and Vulture, George Yard (intro and outro); Morley &amp; Shaw, Lime Street; the Burial Ground, Fen Court; Church of All Hallows Staining, Star Alley. Each location gives the senses, the people and events, <em>Patter</em> (gossip from NPCs, not the Ha'penny spend) and <em>Next</em>.</p>"
+      },
+      "sort": 100000,
+      "_key": "!journal.pages!BEVJgNG6AHkeJOPG.zrDu6PADKuuoo6Vh"
+    },
+    {
+      "_id": "DCfYGjO9nqrcndg4",
+      "name": "George and Vulture (Intro)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Robert Caraway, a weary clerk at Ezekiel Shaw's counting house on Lime Street, meets the Characters in a comfortable old tavern off Lombard Street and offers half his fee now, half on completion (p 26). His seven-year-old son Christopher fled the counting house in terror a month ago and suffers nightmares of being smothered.</p>\n<p><strong>Patter:</strong> Shaw is feared and respected round the Royal Exchange and merciless to debtors; his partner Jasper Morley died two years ago and was the gentler of the two; people think Caraway a fool to stay.</p><p><strong>Next:</strong> Caraway offers to introduce them to Shaw the next morning.</p>"
+      },
+      "sort": 200000,
+      "_key": "!journal.pages!BEVJgNG6AHkeJOPG.DCfYGjO9nqrcndg4"
+    },
+    {
+      "_id": "dSszNlcYzA5gX5cV",
+      "name": "Morley & Shaw",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Part 1 (p 29):</strong> Shaw, sharp-featured and old-fashioned, lives upstairs and won't let strangers poke about. He opens up a little to anyone of apparent status. Mid-conversation he pats his waistcoat for a watch that isn't there. Debtors arrive at eight and he tires of questions.</p>\n<p><strong>Patter:</strong> Shaw has hardened since Morley died; he pays Whitestaff, who has sway in the Saffron Hill rookeries, to lean on debtors; Whitestaff is pushing into the City.</p>\n<p><strong>Next:</strong> Shaw's routine (newsheets, the Royal Exchange at midday, dinner at the Spread Eagle, then Morley's grave in Fen Court) leaves the office empty, and Caraway can get them in.</p>\n<p><strong>Part 2 (p 30):</strong> cold, sparse and oddly empty of ghosts, unlike the crowded streets. Upstairs, reminders of Morley remain. His ghost, young and sharp-featured, searches for his fob watch and blames Shaw. A silvery thread tugs him toward the front wall; a PHYSICAL Challenge, Stepped Up for each helper, holds him until it stops. The house has been silent of ghosts for a month.</p>\n<p><strong>Patter:</strong> Shaw loved Morley like a brother in private; his mood has soured in the last few days.</p><p><strong>Next:</strong> Caraway hasn't seen the watch for days. The thread pulled east, toward the burial ground.</p>"
+      },
+      "sort": 300000,
+      "_key": "!journal.pages!BEVJgNG6AHkeJOPG.dSszNlcYzA5gX5cV"
+    },
+    {
+      "_id": "yde4K6uq7A6TlU19",
+      "name": "Burial Ground, Fen Court",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Rot, mildew, lichen-spotted box graves (p 32). Shaw visits Morley's grave each evening. Gifts left on graves vanish by dawn, and small footprints mark Morley's plot. A stake-out sees urchins carry the keepsakes across Fenchurch Street to All Hallows Staining, by the back route past the Clothworkers' Hall. Child ghosts copy them; a SUPERNATURAL Challenge keeps a Character's own belongings from being playfully pick-pocketed.</p>\n<p><strong>Patter:</strong> crime is up as Ruby River and Whitestaff expand; light-fingered children plague Fenchurch Street.</p><p><strong>Next:</strong> follow the children to the church.</p>"
+      },
+      "sort": 400000,
+      "_key": "!journal.pages!BEVJgNG6AHkeJOPG.yde4K6uq7A6TlU19"
+    },
+    {
+      "_id": "gbR3pHTiPnrKw4lP",
+      "name": "All Hallows Staining",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>A decaying stone church with a tower over a vaulted crypt (p 33). The nave is strewn with rotting flowers and food, but no lasting keepsakes. Two locked doors off the tower landing need a Challenge each: up to the bell, down to the crypt.</p>\n<p>A rat is caught by a silvery band and its essence dragged through the floor (Spirit, or a Stepped Down SUPERNATURAL Challenge, to see it). Investigating that spot draws an attack from the Horror; Danger Sense warns of it.</p>\n<p>In the crypt, an occult pattern in sooty powder is arrayed with stolen keepsakes, the silver fob watch near its centre. Ethereal tendrils rise; a ghost in Sunday dress is dragged in through the wall and devoured. Linger and a thread pulls taut from the watch.</p>\n<p>Use the <em>Horror</em> from the Menagerie. The best ending is to grab the watch and carry it beyond the church's bounds, breaking the thread. There is no expectation that the Characters defeat the Horror now: that lesson is better learned early.</p>"
+      },
+      "sort": 500000,
+      "_key": "!journal.pages!BEVJgNG6AHkeJOPG.gbR3pHTiPnrKw4lP"
+    },
+    {
+      "_id": "qoFmMtHtJ3tfEFKp",
+      "name": "Resolution and Outro",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Outside Lime Street, Morley's ghost waits. Given the watch, he is truly grateful. If you like, Shaw steps out, their bond briefly Blesses his sight, and the partners share a tearful farewell before Morley vanishes; Shaw catches the watch and, for once, smiles (p 35).</p>\n<p>At the George and Vulture, Caraway pays up. His son's nightmares have stopped and Shaw invited the family in for tea. His fascination doesn't cost anyone Decorum. One Character notices an intense young man in a maroon waistcoat scribbling in a notebook: a local writer named Dickens.</p>\n<h2>Expanding the adventure</h2><ul>\n<li><strong>Banishing the Horror:</strong> its Method is Ward (Sound): ring the church bell in its presence. But the bell was taken, illegally via Whitestaff, by the Grocers' Guild Master to their hall on Princes Street.</li>\n<li><strong>Whitestaff:</strong> hopes pleasing the Horror will pay like a deal with the Devil. His urchins mark the Characters, and he may have a bigger employer, perhaps the Guild Master.</li>\n<li><strong>Shaw as a barrier:</strong> he may call the Police and accuse them of burglary if caught upstairs.</li>\n<li><strong>Other keepsakes:</strong> the other items in the pattern must be dealt with or returned; their ghosts may seek the Characters out.</li>\n<li><strong>The secret of All Hallows Staining:</strong> why is there a Horror there at all? A caretaker in the Rectory, a Clothworker, or a priest of St Olave's may want it kept quiet.</li></ul>"
+      },
+      "sort": 600000,
+      "_key": "!journal.pages!BEVJgNG6AHkeJOPG.qoFmMtHtJ3tfEFKp"
+    }
+  ],
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sanction",
+    "systemVersion": "0.1.0"
+  },
+  "_key": "!journal!BEVJgNG6AHkeJOPG"
+}
