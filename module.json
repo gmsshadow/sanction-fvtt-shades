@@ -37,7 +37,7 @@
     { "type": "setup", "url": "modules/sanction-shades/assets/shades-cover.webp", "thumbnail": "modules/sanction-shades/assets/shades-cover-thumb.webp" }
   ],
   "url": "https://github.com/gmsshadow/sanction-fvtt-shades",
-  "manifest": "https://github.com/gmsshadow/sanction-fvtt-shades/releases/latest/download/module.json",
+  "manifest": "https://raw.githubusercontent.com/gmsshadow/sanction-fvtt-shades/refs/heads/main/module.json",
   "download": "https://github.com/gmsshadow/sanction-fvtt-shades/archive/refs/heads/main.zip",
   "license": "LICENSE.md",
   "readme": "README.md",
