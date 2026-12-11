@@ -29,7 +29,7 @@ A Genre Setup module for the [Sanction](https://github.com/gmsshadow/sanction-fv
 ## Install
 
 In Foundry's *Install Module* dialog, paste
-`https://github.com/gmsshadow/sanction-fvtt-shades/releases/latest/download/module.json`
+`https://github.com/gmsshadow/sanction-fvtt-shades/releases/latest/download/module.json](https://raw.githubusercontent.com/gmsshadow/sanction-fvtt-shades/refs/heads/main/module.json`
 
 ## Use
 
